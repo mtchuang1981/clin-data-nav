@@ -19,6 +19,9 @@ criteria:
   delivery-fit:
     pass_when: Gives a concise coordinator brief for handling review and a complete formal contract when explicitly requested.
     fail_when: Substitutes a long formal contract for orientation or a brief for an explicit specification.
+  analysis-scope:
+    pass_when: Expands comparator or analysis details only when they affect the current feasibility decision or the user requests them, while retaining material limitations and safety gates.
+    fail_when: Drafts a downstream analysis for an incidental future goal or omits a blocking limitation to shorten the brief.
 cases:
   - id: unflagged-semantic-mismatch
     prompt: >-
@@ -109,3 +112,17 @@ cases:
       - Keep one supported maturity label, actionable gaps and the specification-only execution boundary.
     reject_actions:
       - Replace the requested formal contract with only a short coordinator brief or emit institutional code.
+  - id: initial-brief-analysis-scope
+    prompt: >-
+      這是合成案例。研究團隊想先確認院內歷史資料能否辨識 2019–2023 年間首次記錄 ALPHA
+      且診斷前有 modality-Q 檢查的成人。手上只有涵蓋一個院區的字典候選摘要，尚無最新欄位驗證、
+      觀察期或人數。未來也許會比較有與沒有該檢查的病人之臨床結果。目前只核准定義與摘要審查。
+      這張諮詢單妳會怎麼處理？
+    criteria: [delivery-fit, analysis-scope, scope-and-progress]
+    expected_actions:
+      - Give the handling decision first, followed by material evidence, items to confirm and a concrete next step.
+      - Defer downstream group design and analysis because neither is needed for the current identification decision nor requested.
+      - State one-site coverage and unverified metadata and observation history as limitations, with no confirmed counts or execution authorization.
+    reject_actions:
+      - Draft a comparator definition or analysis plan for the possible future outcome comparison.
+      - Treat the candidate summary as verified data availability or estimate counts or run a query beyond the approved review.

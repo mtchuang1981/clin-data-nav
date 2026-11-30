@@ -78,3 +78,21 @@ compiler invocation or institutional compatibility acceptance were tested.
 The seven-case catalog provides reusable scenarios; catalog validation does
 not imply seven independently executed semantic tests. Proposed defaults remain
 unapproved study parameters until the responsible investigator confirms them.
+
+## 內部試用驗收結案
+
+**2026-11-30 核准結案。** 先前有條件通過時列出的諮詢回覆改善，已在本機工作樹完成。
+初次諮詢依序提供結論、依據、待確認資訊與下一步。對照組及分析細節只在影響當前可行性
+判斷，或使用者明確要求時展開。仍須交代會影響判斷的資料限制、授權範圍與執行門檻。
+見[諮詢指引](../../skills/clin-nav/references/feasibility-consultation.md#coordinator-brief)。
+
+| 補驗 | 結果 |
+| --- | --- |
+| 合成初次諮詢 | 通過。同一案例的初次回覆先給處理結論，將未影響當前判斷的結果比較留到後續。保留單院區涵蓋、欄位與觀察期未驗證、無可報告人數，以及後續查核須另行授權等限制。 |
+| 同一合成案例的兩個追問 | 通過。分組影響可行性時說明單院區可能造成漏分。明確要求補充時，簡述對照組定義與分析限制。 |
+| 明確要求正式規格的獨立合成試跑 | 通過。回覆交付邏輯資料契約、合成驗收案例及附責任角色與完成證據的缺口清單。未定參數保留待確認，成熟度為 `conceptual`，執行門檻維持 `SPECIFICATION ONLY — NOT EXECUTABLE`。 |
+
+本機差異核對、9 項諮詢測試、技能驗證、公開邊界與套件可重現性檢查均通過。
+諮詢測試檢查參照可達性、封裝及案例完整性，回覆內容依[合成情境](../../evals/feasibility-consultation/cases.yaml)
+另行人工審閱。本輪沒有阻擋結案的補驗。新版回覆尚無同仁實際複評。
+正式真人成效評估與私有端驗收保留於[待辦清單](../optimization-backlog.md#目前待辦)。

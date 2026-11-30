@@ -8,8 +8,9 @@ This reference does not authorize institutional access or implement an Adapter.
 ## Coordinator brief
 
 For orientation without a requested formal contract, use quick explanation.
-Deliver these four content parts in the user's language, using short prose or
-a small decision list rather than the formal implementation headings:
+Lead with the handling decision. Give the four content parts below in order,
+in the user's language, using short prose or a small decision list rather than
+the formal implementation headings:
 
 1. **Handling decision:** what can move forward now, the immediate deliverable,
    and what the current evidence cannot establish.
@@ -25,6 +26,17 @@ a small decision list rather than the formal implementation headings:
 4. **Next deliverable:** name the review sheet, definition decisions or bounded
    specification that follows, the blocking dependency and a concrete action.
    Do not end with only "insufficient information" or a general offer to help.
+
+Expand comparator definitions or analysis details only when they affect the
+current feasibility decision or the user asks for them. If they affect that
+decision, name the dependency and give only the detail needed to resolve it.
+If the user asks for a formal design or analysis, use the appropriate existing
+depth. A possible later outcome comparison alone does not require a comparator
+definition, model, or adjustment plan in the brief.
+
+Keep any material evidence, coverage, or data limitations beside the decision
+they qualify. State the permitted work and the authorization or execution
+blockers when they determine what can happen next, even in a brief answer.
 
 This brief is not a fifth output depth or a replacement for a requested formal
 specification. Explicit mapping, derivation, validation and execution-readiness

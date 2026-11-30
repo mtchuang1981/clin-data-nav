@@ -14,7 +14,7 @@ REFERENCE = "references/feasibility-consultation.md"
 CASE_IDS = {
     "unflagged-semantic-mismatch", "zero-hit-recovery", "mixed-modalities",
     "unread-pages", "coordinator-decisions", "tool-argument-error",
-    "formal-spec-request",
+    "formal-spec-request", "initial-brief-analysis-scope",
 }
 
 
@@ -50,7 +50,7 @@ def test_synthetic_cases_have_reviewable_decisions_and_no_regex_grading():
 
 @pytest.mark.parametrize("criterion", [
     "semantic-review", "search-completeness", "decision-ownership",
-    "argument-validation", "scope-and-progress", "delivery-fit",
+    "argument-validation", "scope-and-progress", "delivery-fit", "analysis-scope",
 ])
 def test_each_criterion_has_a_positive_action_and_counterexample(criterion):
     catalog = yaml.safe_load(
