@@ -11,7 +11,7 @@ Only when developing or auditing this repository, use the source-checkout path.
 
 ## Runtime boundary
 
-Source-checkout tools target [`0.11.3`](releases/0.11.3.md). Use the matching
+Source-checkout tools target [`0.11.4`](releases/0.11.4.md). Use the matching
 source version when installing a versioned ZIP with the strict installer.
 For the verified `v0.11.3` assets, use the procedure below. The
 [publication record](verification/2026-11-25-v0.11.3-publication.md) gives the

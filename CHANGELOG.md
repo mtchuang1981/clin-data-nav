@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.11.4 - 2026-11-30
+
+### Fixes
+
+- Lead initial feasibility consultations with the decision, evidence, items to
+  confirm, and the next action. Expand comparator or analysis details when
+  they affect feasibility or the user requests them.
+- Keep material data limits and authorization requirements in the brief.
+  Synthetic checks covered both the brief and an explicitly requested formal
+  specification.
+
 ## 0.11.3 - 2026-11-25
 
 ### Fixes
