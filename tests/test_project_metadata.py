@@ -2901,9 +2901,9 @@ def test_installation_guides_preserve_quick_update_verified_and_source_paths():
         (
             (ROOT / "docs/installation.md").read_text(encoding="utf-8"),
             ENGLISH_ONBOARDING_CONTRACT,
-            "## Current verified v0.11.3 Release artifact verification",
+            "## Current verified v0.11.4 Release artifact verification",
             "## Historical v0.4.0 Release artifact verification (reference only)",
-            "current verified Release is `v0.11.3`",
+            "current verified Release is `v0.11.4`",
             "The v0.4.0 bundle remains below as a historical verification reference only.",
             (
                 "current verified Release is `v0.4.0`",
@@ -2914,9 +2914,9 @@ def test_installation_guides_preserve_quick_update_verified_and_source_paths():
         (
             (ROOT / "docs/installation.zh-TW.md").read_text(encoding="utf-8"),
             TRADITIONAL_CHINESE_ONBOARDING_CONTRACT,
-            "## 目前已驗證的 v0.11.3 Release 產物核對",
+            "## 目前已驗證的 v0.11.4 Release 產物核對",
             "## 歷史 v0.4.0 Release 產物驗證（僅供參考）",
-            "目前已驗證的 Release 是 `v0.11.3`",
+            "目前已驗證的 Release 是 `v0.11.4`",
             "v0.4.0 套件則保留於下方，僅供歷史驗證參考。",
             (
                 "目前已驗證的 Release 是 `v0.4.0`",
@@ -2942,18 +2942,18 @@ def test_installation_guides_preserve_quick_update_verified_and_source_paths():
         for stale_claim in stale_claims:
             assert stale_claim not in normalized
         current = _markdown_section(text, current_heading, historical_heading)
-        assert 'releaseVersion = "0.11.3"' in current
-        assert 'release_version="0.11.3"' in current
+        assert 'releaseVersion = "0.11.4"' in current
+        assert 'release_version="0.11.4"' in current
         assert "clin-nav-$releaseVersion.zip" in current
         assert "clin-nav-$releaseVersion.manifest.json" in current
         assert "clin-nav-$release_version.zip" in current
         assert "clin-nav-$release_version.manifest.json" in current
         assert (
-            "361201544ad425bb3f1c07cbb79ed4fe5cbb5223d65e857446d1af0fa1a0d917"
+            "1a286facdfd9553387cb5e84d5c46760659270f87ffc85b2083390fdf2604d94"
             in current
         )
         assert (
-            "0e42bbe17af223815a8ecafd3895455867f2ac7f8c3d414d3d15320e389b6278"
+            "7f1c74f9246e3829260d7dca1ee2996286b9de5915474a39497958152b63725d"
             in current
         )
         assert "archive_sha256" in current
