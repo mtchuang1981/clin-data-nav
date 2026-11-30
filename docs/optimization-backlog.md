@@ -31,18 +31,13 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 | 另行授權 | 私有機構端驗收 | 2026-11-05 已整理[公開驗收交接清單](private-adapter-acceptance-checklist.zh-TW.md)。OMOP 1.2 私有實作／快照綁定及編譯器／工具映射仍待機構端授權與驗收；文件完成不代表私有端已通過。 |
 | 另行決定 | 正式真人易用性與成效評估 | 公開評估框架已備妥，正式評估仍待治理流程與另行授權。新版諮詢回覆尚無同仁實際複評。 |
 
-## 本機完成
-
-| 項目 | 結案狀態 |
-| --- | --- |
-| ClinNav 內部試用驗收 | 2026-11-30 核准結案。初次諮詢回覆順序與展開對照組或分析細節的條件已優化，合成諮詢複驗與明確要求正式規格的補驗均通過。變更留在本機工作樹。[本機驗收紀錄](verification/2026-11-16-feasibility-consultation.md#內部試用驗收結案) |
-
 ## 已完成的公開補強
 
 清理測試的證據限於所列的合成案例。歷史自然失敗的完整因果、跨目錄洩漏、長期 inode 重用及掃描後變動仍待證實。[歷史失敗紀錄](verification/2026-11-16-backlog-sync.md)與本機原始診斷均保留。
 
 | 項目 | 完成依據 |
 | --- | --- |
+| ClinNav 內部試用驗收與諮詢回覆優化 | 2026-11-30 核准結案。[PR #34](https://github.com/mtchuang1981/clin-data-nav/pull/34) 已合併至 `main` 的 `8d50976`。合成諮詢複驗、正式規格補驗及合併後的 Windows、Ubuntu、套件比對與 CodeQL 均通過。[驗收與合併紀錄](verification/2026-11-16-feasibility-consultation.md#內部試用驗收結案) |
 | v0.11.2 正式發布 | [PR #25](https://github.com/mtchuang1981/clin-data-nav/pull/25) 已合併，附註標籤 `v0.11.2` 指向 `4a0c89f`。[Release workflow](https://github.com/mtchuang1981/clin-data-nav/actions/runs/45007469684) 全數通過，已建立[公開 Release](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.2)。 |
 | v0.11.2 公開產物驗證 | 已從 GitHub 下載 ZIP 與 manifest，重新計算的 SHA-256 均與 GitHub 及本機候選檔一致。ZIP 雜湊與 manifest 的 `archive_sha256` 一致，發布產物驗證器通過。[發布與下載驗證報告](verification/2026-11-22-v0.11.2-publication.md) |
 | v0.11.2 雙語 README 與安裝指南 | [PR #26](https://github.com/mtchuang1981/clin-data-nav/pull/26) 已合併。雙語 README 和指南中的 PowerShell、POSIX 指令均已更新至已驗證的 v0.11.2，並列出已核對的 ZIP 與 manifest SHA-256。[英文指南](installation.md) · [繁體中文指南](installation.zh-TW.md) |
