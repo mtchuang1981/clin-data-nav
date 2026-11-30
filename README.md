@@ -9,14 +9,14 @@ It does not supply private schemas or claim validated clinical conclusions.
 
 ## Install in a project
 
-Verified public release: [v0.11.3](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.3).
-See the [release notes](docs/releases/0.11.3.md) and
-[download verification record](docs/verification/2026-11-25-v0.11.3-publication.md).
+Verified public release: [v0.11.4](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.4).
+See the [release notes](docs/releases/0.11.4.md) and
+[download verification record](docs/verification/2026-11-30-v0.11.4-publication.md).
 
 | Release asset | SHA-256 |
 | --- | --- |
-| [`clin-nav-0.11.3.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.3/clin-nav-0.11.3.zip) | `361201544ad425bb3f1c07cbb79ed4fe5cbb5223d65e857446d1af0fa1a0d917` |
-| [`clin-nav-0.11.3.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.3/clin-nav-0.11.3.manifest.json) | `0e42bbe17af223815a8ecafd3895455867f2ac7f8c3d414d3d15320e389b6278` |
+| [`clin-nav-0.11.4.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.4/clin-nav-0.11.4.zip) | `1a286facdfd9553387cb5e84d5c46760659270f87ffc85b2083390fdf2604d94` |
+| [`clin-nav-0.11.4.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.4/clin-nav-0.11.4.manifest.json) | `7f1c74f9246e3829260d7dca1ee2996286b9de5915474a39497958152b63725d` |
 
 ```bash
 npx skills add mtchuang1981/clin-data-nav
