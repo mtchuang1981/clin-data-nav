@@ -81,7 +81,7 @@ unapproved study parameters until the responsible investigator confirms them.
 
 ## 內部試用驗收結案
 
-**2026-11-30 核准結案。** 先前有條件通過時列出的諮詢回覆改善，已在本機工作樹完成。
+**2026-11-30 核准結案。** 先前有條件通過時列出的諮詢回覆改善已完成。
 初次諮詢依序提供結論、依據、待確認資訊與下一步。對照組及分析細節只在影響當前可行性
 判斷，或使用者明確要求時展開。仍須交代會影響判斷的資料限制、授權範圍與執行門檻。
 見[諮詢指引](../../skills/clin-nav/references/feasibility-consultation.md#coordinator-brief)。
@@ -96,3 +96,13 @@ unapproved study parameters until the responsible investigator confirms them.
 諮詢測試檢查參照可達性、封裝及案例完整性，回覆內容依[合成情境](../../evals/feasibility-consultation/cases.yaml)
 另行人工審閱。本輪沒有阻擋結案的補驗。新版回覆尚無同仁實際複評。
 正式真人成效評估與私有端驗收保留於[待辦清單](../optimization-backlog.md#目前待辦)。
+
+### 合併後查核
+
+[PR #34](https://github.com/mtchuang1981/clin-data-nav/pull/34) 已合併至 `main` 的
+`8d50976`。本機 `main` 已快轉至同一提交。GitHub Actions 在該合併提交上的
+[Windows](https://github.com/mtchuang1981/clin-data-nav/actions/runs/46385069738/job/141733233472)、
+[Ubuntu](https://github.com/mtchuang1981/clin-data-nav/actions/runs/46385069738/job/141733233813)、
+[套件比對](https://github.com/mtchuang1981/clin-data-nav/actions/runs/46385069738/job/141735310181) 與
+[CodeQL](https://github.com/mtchuang1981/clin-data-nav/actions/runs/46385069724) 均通過。
+諮詢回覆改善尚未納入當時最新的正式發布 `v0.11.3`。
