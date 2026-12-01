@@ -37,7 +37,7 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 
 | 項目 | 完成依據 |
 | --- | --- |
-| v0.11.4 公開發布結案 | 正式發布、公開產物雜湊與雙語文件已核對，PR #37 合併後 CI 通過。隔離試裝的 26 個檔案逐位元組符合正式 manifest。Codex CLI `0.152.1` 實際載入並採用新版諮詢指引。`0.172.0` 受本機執行環境阻擋，待環境恢復後補驗。[發布驗證報告](verification/2026-11-30-v0.11.4-publication.md#isolated-installation-and-closeout) |
+| v0.11.4 公開發布結案 | 正式發布、公開產物雜湊與雙語文件已核對，PR #37 合併後 CI 通過。隔離試裝的 26 個檔案逐位元組符合正式 manifest。Codex CLI `0.152.1` 及搭配 MXC 的 `0.172.0` 均實際載入並採用新版諮詢指引。原先 `elevated` 沙箱佈建失敗仍待釐清。[發布驗證報告](verification/2026-11-30-v0.11.4-publication.md#isolated-installation-and-closeout) · [MXC 補驗](verification/2026-11-30-v0.11.4-publication.md#codex-cli-01720-retest-with-mxc) |
 | ClinNav 內部試用驗收與諮詢回覆優化 | 2026-11-30 核准結案。[PR #34](https://github.com/mtchuang1981/clin-data-nav/pull/34) 已合併至 `main` 的 `8d50976`。合成諮詢複驗、正式規格補驗及合併後的 Windows、Ubuntu、套件比對與 CodeQL 均通過。[驗收與合併紀錄](verification/2026-11-16-feasibility-consultation.md#內部試用驗收結案) |
 | v0.11.2 正式發布 | [PR #25](https://github.com/mtchuang1981/clin-data-nav/pull/25) 已合併，附註標籤 `v0.11.2` 指向 `4a0c89f`。[Release workflow](https://github.com/mtchuang1981/clin-data-nav/actions/runs/45007469684) 全數通過，已建立[公開 Release](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.2)。 |
 | v0.11.2 公開產物驗證 | 已從 GitHub 下載 ZIP 與 manifest，重新計算的 SHA-256 均與 GitHub 及本機候選檔一致。ZIP 雜湊與 manifest 的 `archive_sha256` 一致，發布產物驗證器通過。[發布與下載驗證報告](verification/2026-11-22-v0.11.2-publication.md) |
