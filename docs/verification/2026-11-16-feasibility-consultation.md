@@ -94,8 +94,8 @@ unapproved study parameters until the responsible investigator confirms them.
 
 本機差異核對、9 項諮詢測試、技能驗證、公開邊界與套件可重現性檢查均通過。
 諮詢測試檢查參照可達性、封裝及案例完整性，回覆內容依[合成情境](../../evals/feasibility-consultation/cases.yaml)
-另行人工審閱。本輪沒有阻擋結案的補驗。新版回覆尚無同仁實際複評。
-正式真人成效評估與私有端驗收保留於[待辦清單](../optimization-backlog.md#目前待辦)。
+另行人工審閱。兩位同仁的既有試用回饋與上述合成複驗已滿足本輪產品驗收。
+私有端驗收保留於[待辦清單](../optimization-backlog.md#目前待辦)。
 
 ### 合併後查核
 

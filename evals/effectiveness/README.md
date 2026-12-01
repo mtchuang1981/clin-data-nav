@@ -10,6 +10,12 @@ and CI makes no external model call.
 No human study has been authorized or conducted by adding this framework. The
 checked-in reports are synthetic examples, not observed results.
 
+The 16-participant pilot is an optional research framework. ClinNav's
+open-source product acceptance and releases do not require recruitment or a
+human study.
+
+16 人先導研究框架供日後有研究需求時使用。ClinNav 開源專案的產品驗收與發布無須招募或執行人體研究。
+
 ## Stages and authority
 
 | Stage | Safe repository activity | Separate authorization required |

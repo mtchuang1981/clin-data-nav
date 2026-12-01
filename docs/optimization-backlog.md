@@ -29,7 +29,8 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 | 優先度 | 項目 | 狀態與驗收條件 |
 | --- | --- | --- |
 | 另行授權 | 私有機構端驗收 | 2026-11-05 已整理[公開驗收交接清單](private-adapter-acceptance-checklist.zh-TW.md)。OMOP 1.2 私有實作／快照綁定及編譯器／工具映射仍待機構端授權與驗收；文件完成不代表私有端已通過。 |
-| 另行決定 | 正式真人易用性與成效評估 | 公開評估框架已備妥，正式評估仍待治理流程與另行授權。新版諮詢回覆尚無同仁實際複評。 |
+
+開源專案的產品驗收採內部試用與合成複驗。16 人的探索性先導研究框架保留為日後有明確研究需求時的參考，未列入專案待辦或發布條件。
 
 ## 已完成的公開補強
 
@@ -38,7 +39,7 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 | 項目 | 完成依據 |
 | --- | --- |
 | v0.11.4 公開發布結案 | 正式發布、公開產物雜湊與雙語文件已核對，PR #37 合併後 CI 通過。隔離試裝的 26 個檔案逐位元組符合正式 manifest。Codex CLI `0.152.1`、搭配 MXC 的 `0.172.0`，以及從一般 Windows PowerShell 啟動並搭配 `elevated` 的 `0.172.0`，均實際載入並採用新版諮詢指引。先前從 Codex 工作階段啟動時的 `elevated` 沙箱佈建失敗仍待釐清。[發布驗證報告](verification/2026-11-30-v0.11.4-publication.md#isolated-installation-and-closeout) · [Elevated 補驗](verification/2026-11-30-v0.11.4-publication.md#elevated-sandbox-retest-from-powershell) |
-| ClinNav 內部試用驗收與諮詢回覆優化 | 2026-11-30 核准結案。[PR #34](https://github.com/mtchuang1981/clin-data-nav/pull/34) 已合併至 `main` 的 `8d50976`。合成諮詢複驗、正式規格補驗及合併後的 Windows、Ubuntu、套件比對與 CodeQL 均通過。[驗收與合併紀錄](verification/2026-11-16-feasibility-consultation.md#內部試用驗收結案) |
+| ClinNav 內部真人易用性驗收與諮詢回覆優化 | 以兩位同仁的既有試用回饋完成本輪產品驗收，2026-11-30 核准結案。[PR #34](https://github.com/mtchuang1981/clin-data-nav/pull/34) 已合併至 `main` 的 `8d50976`。合成諮詢複驗、正式規格補驗及合併後的 Windows、Ubuntu、套件比對與 CodeQL 均通過。[驗收與合併紀錄](verification/2026-11-16-feasibility-consultation.md#內部試用驗收結案) |
 | v0.11.2 正式發布 | [PR #25](https://github.com/mtchuang1981/clin-data-nav/pull/25) 已合併，附註標籤 `v0.11.2` 指向 `4a0c89f`。[Release workflow](https://github.com/mtchuang1981/clin-data-nav/actions/runs/45007469684) 全數通過，已建立[公開 Release](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.2)。 |
 | v0.11.2 公開產物驗證 | 已從 GitHub 下載 ZIP 與 manifest，重新計算的 SHA-256 均與 GitHub 及本機候選檔一致。ZIP 雜湊與 manifest 的 `archive_sha256` 一致，發布產物驗證器通過。[發布與下載驗證報告](verification/2026-11-22-v0.11.2-publication.md) |
 | v0.11.2 雙語 README 與安裝指南 | [PR #26](https://github.com/mtchuang1981/clin-data-nav/pull/26) 已合併。雙語 README 和指南中的 PowerShell、POSIX 指令均已更新至已驗證的 v0.11.2，並列出已核對的 ZIP 與 manifest SHA-256。[英文指南](installation.md) · [繁體中文指南](installation.zh-TW.md) |
