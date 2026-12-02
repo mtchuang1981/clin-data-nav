@@ -527,41 +527,52 @@ def test_bilingual_publication_cleans_first_stage_when_second_staging_fails(
     assert not list(tmp_path.glob(".*.bak"))
 
 
-def test_report_paths_reject_hardlink_output_alias_input_alias_and_language_mix(
-    tmp_path,
-):
+def _link_or_skip(source: Path, destination: Path) -> None:
+    try:
+        os.link(source, destination)
+    except PermissionError as error:
+        if getattr(error, "winerror", None) == 5:
+            pytest.skip("Windows denied hardlink creation in this test directory")
+        raise
+
+
+def test_report_paths_reject_hardlink_output_and_input_aliases(tmp_path):
     summary = tmp_path / "summary.json"
     english = tmp_path / "report.md"
     chinese = tmp_path / "report.zh-TW.md"
     summary.write_bytes(b"{}\n")
     english.write_bytes(b"old\n")
-    os.link(english, chinese)
+    _link_or_skip(english, chinese)
 
     with pytest.raises(ValueError, match="alias"):
         report_module._validate_report_paths(summary, english, chinese)
 
     chinese.unlink()
-    os.link(summary, chinese)
+    _link_or_skip(summary, chinese)
     with pytest.raises(ValueError, match="alias"):
         report_module._validate_report_paths(summary, english, chinese)
 
-    chinese.unlink()
+
+def test_report_paths_reject_swapped_language_filenames(tmp_path):
+    summary = tmp_path / "summary.json"
+    summary.write_bytes(b"{}\n")
     with pytest.raises(ValueError, match="language"):
         report_module._validate_report_paths(
             summary, tmp_path / "english.zh-TW.md", tmp_path / "chinese.md"
         )
 
 
-def test_redirected_synthetic_generation_and_input_alias_leave_files_unchanged(
-    tmp_path,
-):
+@pytest.mark.parametrize("input_alias", [False, True], ids=["redirected", "hardlink"])
+def test_rejected_report_generation_leaves_files_unchanged(tmp_path, input_alias):
     summary = tmp_path / "synthetic-summary.json"
     english = tmp_path / "report.md"
     chinese = tmp_path / "report.zh-TW.md"
     summary.write_bytes(SUMMARY.read_bytes())
     original = summary.read_bytes()
+    if input_alias:
+        _link_or_skip(summary, english)
 
-    redirected = subprocess.run(
+    result = subprocess.run(
         [
             sys.executable,
             str(RENDERER),
@@ -576,31 +587,14 @@ def test_redirected_synthetic_generation_and_input_alias_leave_files_unchanged(
         text=True,
         check=False,
     )
-    assert redirected.returncode == 2
-    assert redirected.stderr == "simulation benchmark report rendering failed\n"
-    assert not english.exists()
-    assert not chinese.exists()
-
-    os.link(summary, english)
-    aliased = subprocess.run(
-        [
-            sys.executable,
-            str(RENDERER),
-            "--summary",
-            str(summary),
-            "--english",
-            str(english),
-            "--traditional-chinese",
-            str(chinese),
-        ],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    assert aliased.returncode == 2
+    assert result.returncode == 2
     assert summary.read_bytes() == original
-    assert english.read_bytes() == original
     assert not chinese.exists()
+    if input_alias:
+        assert english.read_bytes() == original
+    else:
+        assert result.stderr == "simulation benchmark report rendering failed\n"
+        assert not english.exists()
 
 
 def test_external_non_synthetic_summary_renders_without_example_label(tmp_path):
