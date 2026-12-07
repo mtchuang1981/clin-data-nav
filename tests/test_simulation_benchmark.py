@@ -449,6 +449,12 @@ def _live_windows_response_resources(benchmark, handles, descriptors):
             benchmark._windows_handle_info(handle)
         except ValueError:
             continue
+        except OSError as error:
+            # ctypes can surface STATUS_INVALID_HANDLE as a signed Windows error.
+            code = getattr(error, "winerror", None)
+            if code is not None and (code & 0xFFFFFFFF) == 0xC0000008:
+                continue
+            raise
         live_handles.append(handle)
     return live_handles, live_descriptors
 

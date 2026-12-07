@@ -4,6 +4,7 @@ import json
 import shutil
 import subprocess
 import sys
+from types import SimpleNamespace
 from zipfile import ZipFile
 
 import pytest
@@ -211,16 +212,17 @@ def test_git_environment_filter_keeps_safe_directory_config_and_removes_redirect
         captured.update(kwargs["env"])
         return subprocess.CompletedProcess(arguments[0], 0, "", "")
 
-    for name in (
-        "GIT_DIR",
-        "GIT_WORK_TREE",
-        "GIT_OBJECT_DIRECTORY",
-        "GIT_NAMESPACE",
-    ):
-        monkeypatch.setenv(name, "redirect")
-    monkeypatch.setenv("GIT_CONFIG_COUNT", "1")
-    monkeypatch.setenv("GIT_CONFIG_KEY_0", "safe.directory")
-    monkeypatch.setenv("GIT_CONFIG_VALUE_0", "*")
+    environment = {
+        "GIT_DIR": "redirect",
+        "GIT_WORK_TREE": "redirect",
+        "GIT_OBJECT_DIRECTORY": "redirect",
+        "GIT_NAMESPACE": "redirect",
+        "GIT_CONFIG_COUNT": "1",
+        "GIT_CONFIG_KEY_0": "safe.directory",
+        "GIT_CONFIG_VALUE_0": "*",
+    }
+    # Restoring an empty variable can remove it from the Windows process environment.
+    monkeypatch.setattr(verify_release, "os", SimpleNamespace(environ=environment))
     monkeypatch.setattr(verify_release.subprocess, "run", run)
 
     verify_release._git(tmp_path, "status")
