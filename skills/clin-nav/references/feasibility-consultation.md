@@ -45,6 +45,24 @@ request retains the default structured specification in rwe-question-routing.md.
 When discussing code maturity, state one supported existing label and retain
 SPECIFICATION ONLY — NOT EXECUTABLE while execution gates remain unmet.
 
+## Optional standard-concept translation
+
+When a consultation supplies standard concepts and the approved Adapter offers
+translation for that vocabulary, use it to obtain candidate codes. Follow the
+tool's current input contract and record the original vocabulary and concept.
+
+1. Keep the translation output as candidates, including unmapped or ambiguous
+   concepts that need review.
+2. Verify candidates separately for each authorized site with the appropriate
+   `resolve_*` tool, using its own approved inputs. Record site-specific matches
+   and gaps. A result at one site does not establish coverage at another.
+3. Ask the requester to confirm the proposed inclusions and exclusions, with
+   reasons and unresolved items, before using the selections in a specification.
+
+If translation is unavailable or unsupported, use the existing authorized
+resolver workflow with approved terms or codes. Keep unresolved mappings open
+for clarification rather than inferring them or broadening access.
+
 ## Clinical selection is separate from dictionary matching
 
 For a candidate set, distinguish three decisions:

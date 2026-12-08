@@ -15,11 +15,15 @@ CASE_IDS = {
     "unflagged-semantic-mismatch", "zero-hit-recovery", "mixed-modalities",
     "unread-pages", "coordinator-decisions", "tool-argument-error",
     "formal-spec-request", "initial-brief-analysis-scope",
+    "optional-standard-concept-translation",
 }
 
 
 def test_consultation_reference_is_packaged_and_reachable(tmp_path):
     assert REFERENCE in (SKILL / "SKILL.md").read_text(encoding="utf-8")
+    assert "## Optional standard-concept translation" in (SKILL / REFERENCE).read_text(
+        encoding="utf-8"
+    )
     result = build_package(SKILL, tmp_path / "package")
     assert REFERENCE in result.files
     copied = tmp_path / "skill" / "clin-nav"
