@@ -106,3 +106,23 @@ unapproved study parameters until the responsible investigator confirms them.
 [套件比對](https://github.com/mtchuang1981/clin-data-nav/actions/runs/46385069738/job/141735310181) 與
 [CodeQL](https://github.com/mtchuang1981/clin-data-nav/actions/runs/46385069724) 均通過。
 諮詢回覆改善尚未納入當時最新的正式發布 `v0.11.3`。
+
+## 選用標準概念轉譯指引結案
+
+2026-12-09 核准結案。[PR #43](https://github.com/mtchuang1981/clin-data-nav/pull/43)
+已合併至 `main` 的 `f28f988`，本機 `main` 已同步至同一提交。
+這次新增的[選用指引](../../skills/clin-nav/references/feasibility-consultation.md#optional-standard-concept-translation)
+依序取得候選碼、使用適用的 `resolve_*` 工具逐一查證已授權院區，再由申請者確認納入與排除。
+詞彙不支援轉譯時，沿用既有的授權查證流程，未能確認的對應保留待查。
+
+獨立複驗一個[合成案例](../../evals/feasibility-consultation/cases.yaml)並通過。
+回覆保留轉譯結果為候選，辨識 A 站已匹配、B 站尚未查證，並請申請者確認納排。
+另一個詞彙不支援轉譯時，回覆提出以核准術語或代碼走既有查證流程。
+複驗使用虛構摘要，未呼叫私有工具或查詢病人資料。本機 Windows 全套測試為 2,053 項通過、14 項跳過。
+
+合併提交 `f28f988` 的 [Windows](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48210090552/job/147983794200)、
+[Ubuntu](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48210090552/job/147983794645)、
+[跨平台套件比對](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48210090552/job/147985903728)與
+[CodeQL](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48210089918)均通過。
+契約與版號維持原樣，這次指引尚未納入已發布的 `v0.11.4` 套件。
+私有機構端驗收與 Codex 受管理環境的 Windows 檔案操作問題仍列在[待辦清單](../optimization-backlog.md#目前待辦)。

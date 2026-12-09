@@ -39,6 +39,7 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 
 | 項目 | 完成依據 |
 | --- | --- |
+| ClinNav 選用標準概念轉譯指引 | 2026-12-09 核准結案。[PR #43](https://github.com/mtchuang1981/clin-data-nav/pull/43) 已合併至 `main` 的 `f28f988`。逐院查證、申請者確認納排及不支援轉譯的處理均通過合成複驗。合併後 Windows、Ubuntu、跨平台套件比對與 CodeQL 均通過。[驗證與合併紀錄](verification/2026-11-16-feasibility-consultation.md#選用標準概念轉譯指引結案) |
 | v0.11.4 公開發布結案 | 正式發布、公開產物雜湊與雙語文件已核對，PR #37 合併後 CI 通過。隔離試裝的 26 個檔案逐位元組符合正式 manifest。Codex CLI `0.152.1`、搭配 MXC 的 `0.172.0`，以及從一般 Windows PowerShell 啟動並搭配 `elevated` 的 `0.172.0`，均實際載入並採用新版諮詢指引。先前從 Codex 工作階段啟動時的 `elevated` 沙箱佈建失敗仍待釐清。[發布驗證報告](verification/2026-11-30-v0.11.4-publication.md#isolated-installation-and-closeout) · [Elevated 補驗](verification/2026-11-30-v0.11.4-publication.md#elevated-sandbox-retest-from-powershell) |
 | ClinNav 內部真人易用性驗收與諮詢回覆優化 | 以兩位同仁的既有試用回饋完成本輪產品驗收，2026-11-30 核准結案。[PR #34](https://github.com/mtchuang1981/clin-data-nav/pull/34) 已合併至 `main` 的 `8d50976`。合成諮詢複驗、正式規格補驗及合併後的 Windows、Ubuntu、套件比對與 CodeQL 均通過。[驗收與合併紀錄](verification/2026-11-16-feasibility-consultation.md#內部試用驗收結案) |
 | v0.11.2 正式發布 | [PR #25](https://github.com/mtchuang1981/clin-data-nav/pull/25) 已合併，附註標籤 `v0.11.2` 指向 `4a0c89f`。[Release workflow](https://github.com/mtchuang1981/clin-data-nav/actions/runs/45007469684) 全數通過，已建立[公開 Release](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.2)。 |
