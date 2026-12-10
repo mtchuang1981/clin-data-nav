@@ -12,9 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
     ("README.md", "Documentation", "Review"),
     ("README.zh-TW.md", "文件導覽", "查看"),
 ])
-def test_readme_release_navigation_matches_latest_published_changelog(name, heading, action):
+def test_readme_release_navigation_matches_latest_dated_changelog(name, heading, action):
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    # Dated release entries exclude Unreleased and prerelease headings.
+    # Dated entries include local release candidates. Download links have their own checks.
     versions = re.findall(r"(?m)^## ([0-9]+\.[0-9]+\.[0-9]+) - [0-9]{4}-[0-9]{2}-[0-9]{2}$", changelog)
     assert versions, "CHANGELOG.md must contain a dated release"
     latest = max(versions, key=lambda version: tuple(map(int, version.split("."))))

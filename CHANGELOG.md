@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.5 - 2026-12-10
+
+### Guidance and verification
+
+- Include optional standard-concept translation guidance in the installable
+  Skill. Treat translated codes as candidates, verify them for each authorized
+  site with the appropriate `resolve_*` tool, and ask the requester to confirm
+  inclusions and exclusions before finalizing a specification.
+- Continue with the authorized resolver workflow when translation is
+  unavailable. Keep ambiguous or unmapped candidates open for clarification.
+  A synthetic consultation covers site-specific results and unresolved mappings.
+
 ## 0.11.4 - 2026-11-30
 
 ### Fixes
