@@ -63,6 +63,60 @@ If translation is unavailable or unsupported, use the existing authorized
 resolver workflow with approved terms or codes. Keep unresolved mappings open
 for clarification rather than inferring them or broadening access.
 
+## Site-by-site candidate changes and cohort counts
+
+For a requested multi-site review with versioned candidate decisions and
+supplied cohort summaries, give the handling decision first and use two
+small Markdown tables.
+
+| Site and code | Source and vocabulary version | Previous decision | Current decision and reason | Confirmation or evidence needed |
+| --- | --- | --- | --- | --- |
+
+Record the original concept code and vocabulary. State them above the table
+when they apply to every row. Keep dictionary verification and requester
+approval separate. Show additions, removals and changes to pending decisions.
+Keep the existing confirmed set in effect until the requester confirms a
+proposed inclusion or exclusion.
+
+| Site | Starting population | After the concept rule, prior → current | After the next eligibility rule, prior → current | Gap or change |
+| --- | --- | --- | --- | --- |
+
+Use only supplied or authorized aggregate results. Identify the count unit and
+the definition version behind each result. Compare versions within a site only
+when the snapshot, population, observation window and other rules are aligned;
+otherwise flag the difference in inputs before interpreting a change. Keep
+unreported, suppressed or unavailable counts explicit. Use zero only when it
+was reported as zero. Report site counts separately. Cross-site totals require
+an authorized aggregation and an explicit plan for overlapping people.
+
+Name the unresolved decision or missing aggregate that blocks a shared
+specification. A site-level increase describes the supplied count change;
+clinical validity, coverage and permission to execute require their own evidence.
+
+### Locking an approved codelist
+
+Keep a stable codelist ID across versions. Retain each signed-off version with
+its original content. Start a new draft when the selection or vocabulary
+version changes. Record the authorized reviewer's identity, sign-off date and
+content SHA-256 for the new version. For a research specification, retain the
+exact codelist ID, version and SHA-256 as a separate study pin. Avoid aliases
+such as `latest`.
+
+From a repository checkout, the three-site synthetic example can be checked
+offline:
+
+```text
+python scripts/check_codelist_lock.py --manifest evals/feasibility-consultation/three-site-codelist-manifest.json --study-pin evals/feasibility-consultation/three-site-study-codelist.json
+```
+
+The example pins signed-off v1 and keeps v2 as a draft. The checker hashes
+the codelist ID, selected explicit version, source concept and each site's
+vocabulary version and included codes. It uses UTF-8 JSON with sorted keys,
+compact separators and list order preserved. The digest must match both the
+sign-off record and the study pin. Keep both records in governed version
+control. The checker verifies their consistency, while reviewer identity,
+version retention and execution authorization depend on the governed process.
+
 ## Clinical selection is separate from dictionary matching
 
 For a candidate set, distinguish three decisions:

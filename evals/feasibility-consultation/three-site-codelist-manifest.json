@@ -1,0 +1,65 @@
+{
+  "schema_version": "1",
+  "codelist_id": "synth-angio-three-site",
+  "versions": {
+    "v1": {
+      "content": {
+        "source_vocabulary": "SYN-STANDARD-1",
+        "source_code": "SYN-ANGIO",
+        "sites": {
+          "A": {
+            "vocabulary_version": "SYN-A-1",
+            "include": [
+              "A-01"
+            ]
+          },
+          "B": {
+            "vocabulary_version": "SYN-B-1",
+            "include": [
+              "B-01"
+            ]
+          },
+          "C": {
+            "vocabulary_version": "SYN-C-1",
+            "include": [
+              "C-01"
+            ]
+          }
+        }
+      },
+      "signoff": {
+        "reviewer": "SYN-REQUESTER-1",
+        "signed_on": "2026-12-10",
+        "sha256": "3075677f3a4f587d7400faf0a7ba1a713f7128a44242de6f56dccda4f7289932"
+      }
+    },
+    "v2": {
+      "content": {
+        "source_vocabulary": "SYN-STANDARD-1",
+        "source_code": "SYN-ANGIO",
+        "sites": {
+          "A": {
+            "vocabulary_version": "SYN-A-1",
+            "include": [
+              "A-01"
+            ]
+          },
+          "B": {
+            "vocabulary_version": "SYN-B-2",
+            "include": [
+              "B-01",
+              "B-02"
+            ]
+          },
+          "C": {
+            "vocabulary_version": "SYN-C-1",
+            "include": [
+              "C-01"
+            ]
+          }
+        }
+      },
+      "signoff": null
+    }
+  }
+}
