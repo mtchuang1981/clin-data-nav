@@ -221,12 +221,12 @@ def test_candidate_package_and_manifest_names_match_project_version(tmp_path):
     )
     manifest = json.loads(result.manifest.read_text(encoding="utf-8"))
 
-    assert result.archive.name == "clin-nav-0.11.4.zip"
+    assert result.archive.name == "clin-nav-0.11.5.zip"
     assert (
         result.manifest.name
-        == "clin-nav-0.11.4.manifest.json"
+        == "clin-nav-0.11.5.manifest.json"
     )
-    assert manifest["version"] == "0.11.4"
+    assert manifest["version"] == "0.11.5"
     assert manifest["archive"] == result.archive.name
 
 
