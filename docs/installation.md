@@ -3,7 +3,7 @@
 [繁體中文](installation.zh-TW.md)
 
 The recommended path is a project-local installation with `npx skills add`.
-The current verified Release is `v0.11.4`.
+The current verified Release is `v0.11.5`.
 Its exact `clin-nav` artifact verification and installation path is below.
 The immutable v0.6.0 Release remains available as a historical version.
 The v0.4.0 ZIP material is a historical verification reference, not an installation path.
@@ -11,10 +11,10 @@ Only when developing or auditing this repository, use the source-checkout path.
 
 ## Runtime boundary
 
-Source-checkout tools target [`0.11.4`](releases/0.11.4.md). Use the matching
+Source-checkout tools target [`0.11.5`](releases/0.11.5.md). Use the matching
 source version when installing a versioned ZIP with the strict installer.
-For the verified `v0.11.4` assets, use the procedure below. The
-[publication record](verification/2026-11-30-v0.11.4-publication.md) gives the
+For the verified `v0.11.5` assets, use the procedure below. The
+[publication record](verification/2026-12-10-v0.11.5-publication.md) gives the
 downloaded artifact hashes and verification details.
 
 The instruction-only installed Skill does not require Python. It consists of
@@ -169,20 +169,20 @@ npx skills update clin-nav --project --yes
 Confirm discovery again with `/skills`. If the displayed behavior is stale,
 follow the stage-specific recovery below instead of reinstalling blindly.
 
-## Current verified v0.11.4 Release artifact verification
+## Current verified v0.11.5 Release artifact verification
 
 These checks identify the verified published bytes, not platform-enforced
-Release immutability. On 2026-11-30, GitHub's API reported `immutable: false`
+Release immutability. On 2026-12-10, GitHub's API reported `immutable: false`
 for this Release. The publisher refuses an existing Release, and this process
 does not move published tags or replace their assets; that policy is not a
 platform lock.
 
-The current verified Release is `v0.11.4`. Its exact published assets
-are `clin-nav-0.11.4.zip` and `clin-nav-0.11.4.manifest.json`. The commands below
+The current verified Release is `v0.11.5`. Its exact published assets
+are `clin-nav-0.11.5.zip` and `clin-nav-0.11.5.manifest.json`. The commands below
 download both assets from that same Release, verify the manifest
 against its published SHA-256, and then verify the ZIP against both its
 published SHA-256 and the manifest's `archive_sha256` before installation.
-These values are bound to the reproducible v0.11.4 artifacts and the successful
+These values are bound to the reproducible v0.11.5 artifacts and the successful
 Linux/Windows package comparison for the tagged source.
 
 Earlier releases, including [v0.9.0](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.9.0), remain available with unchanged assets. The
@@ -191,11 +191,11 @@ v0.4.0 bundle remains below as a historical verification reference only.
 PowerShell:
 
 ```powershell
-$releaseVersion = "0.11.4"
+$releaseVersion = "0.11.5"
 $archiveName = "clin-nav-$releaseVersion.zip"
 $manifestName = "clin-nav-$releaseVersion.manifest.json"
-$expectedArchiveSha256 = "1a286facdfd9553387cb5e84d5c46760659270f87ffc85b2083390fdf2604d94"
-$expectedManifestSha256 = "7f1c74f9246e3829260d7dca1ee2996286b9de5915474a39497958152b63725d"
+$expectedArchiveSha256 = "a515b82533bbfa06257299ec3a07005f0c53a69d4595adcc2a4f08ddde875c61"
+$expectedManifestSha256 = "f28c5bf87d9a9f3a3cd65fa77bd28bab76fe5801c951309f055fa3cedf90b9a7"
 $releaseBase = "https://github.com/mtchuang1981/clin-data-nav/releases/download/v$releaseVersion"
 Invoke-WebRequest "$releaseBase/$archiveName" -OutFile $archiveName
 Invoke-WebRequest "$releaseBase/$manifestName" -OutFile $manifestName
@@ -210,7 +210,7 @@ if ($actualArchiveSha256 -ne $expectedArchiveSha256) { throw "Archive SHA-256 mi
 
 $skillsRoot = Join-Path (Get-Location) ".agents/skills"
 $skillDirectory = Join-Path $skillsRoot "clin-nav"
-$stagingDirectory = Join-Path $skillsRoot ".clin-nav-v0.11.4-staged"
+$stagingDirectory = Join-Path $skillsRoot ".clin-nav-v0.11.5-staged"
 if (Test-Path $skillDirectory) { throw "Installation already exists" }
 if (Test-Path $stagingDirectory) { throw "Staging directory already exists" }
 New-Item -ItemType Directory -Path $skillsRoot -Force | Out-Null
@@ -223,11 +223,11 @@ Move-Item -LiteralPath $stagingDirectory -Destination $skillDirectory
 POSIX shell:
 
 ```bash
-release_version="0.11.4"
+release_version="0.11.5"
 archive_name="clin-nav-$release_version.zip"
 manifest_name="clin-nav-$release_version.manifest.json"
-expected_archive_sha256="1a286facdfd9553387cb5e84d5c46760659270f87ffc85b2083390fdf2604d94"
-expected_manifest_sha256="7f1c74f9246e3829260d7dca1ee2996286b9de5915474a39497958152b63725d"
+expected_archive_sha256="a515b82533bbfa06257299ec3a07005f0c53a69d4595adcc2a4f08ddde875c61"
+expected_manifest_sha256="f28c5bf87d9a9f3a3cd65fa77bd28bab76fe5801c951309f055fa3cedf90b9a7"
 release_base="https://github.com/mtchuang1981/clin-data-nav/releases/download/v$release_version"
 curl -fL "$release_base/$archive_name" -o "$archive_name"
 curl -fL "$release_base/$manifest_name" -o "$manifest_name"
@@ -248,7 +248,7 @@ test "$actual_archive_sha256" = "$expected_archive_sha256" || { echo "Archive SH
 
 skills_root="$PWD/.agents/skills"
 skill_directory="$skills_root/clin-nav"
-staging_directory="$skills_root/.clin-nav-v0.11.4-staged"
+staging_directory="$skills_root/.clin-nav-v0.11.5-staged"
 test ! -e "$skill_directory" || { echo "Installation already exists" >&2; exit 1; }
 test ! -e "$staging_directory" || { echo "Staging directory already exists" >&2; exit 1; }
 mkdir -p "$skills_root"
