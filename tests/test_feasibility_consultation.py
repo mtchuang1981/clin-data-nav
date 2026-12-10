@@ -15,15 +15,15 @@ CASE_IDS = {
     "unflagged-semantic-mismatch", "zero-hit-recovery", "mixed-modalities",
     "unread-pages", "coordinator-decisions", "tool-argument-error",
     "formal-spec-request", "initial-brief-analysis-scope",
-    "optional-standard-concept-translation",
+    "optional-standard-concept-translation", "three-site-feasibility-review",
 }
 
 
 def test_consultation_reference_is_packaged_and_reachable(tmp_path):
     assert REFERENCE in (SKILL / "SKILL.md").read_text(encoding="utf-8")
-    assert "## Optional standard-concept translation" in (SKILL / REFERENCE).read_text(
-        encoding="utf-8"
-    )
+    guidance = (SKILL / REFERENCE).read_text(encoding="utf-8")
+    assert "## Optional standard-concept translation" in guidance
+    assert "## Site-by-site candidate changes and cohort counts" in guidance
     result = build_package(SKILL, tmp_path / "package")
     assert REFERENCE in result.files
     copied = tmp_path / "skill" / "clin-nav"
@@ -55,6 +55,7 @@ def test_synthetic_cases_have_reviewable_decisions_and_no_regex_grading():
 @pytest.mark.parametrize("criterion", [
     "semantic-review", "search-completeness", "decision-ownership",
     "argument-validation", "scope-and-progress", "delivery-fit", "analysis-scope",
+    "site-count-comparison",
 ])
 def test_each_criterion_has_a_positive_action_and_counterexample(criterion):
     catalog = yaml.safe_load(
