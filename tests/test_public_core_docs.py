@@ -32,15 +32,15 @@ def test_readme_release_navigation_matches_latest_dated_changelog(name, heading,
 
 
 @pytest.mark.parametrize(("name", "heading"), [
-    ("installation.md", "## Current verified v0.11.4 Release artifact verification"),
-    ("installation.zh-TW.md", "## 目前已驗證的 v0.11.4 Release 產物核對"),
+    ("installation.md", "## Current verified v0.11.5 Release artifact verification"),
+    ("installation.zh-TW.md", "## 目前已驗證的 v0.11.5 Release 產物核對"),
 ])
 def test_current_release_asset_names_are_consistent(name, heading):
     text = (ROOT / "docs" / name).read_text(encoding="utf-8")
     assert heading in text, "current verified release section is missing or stale"
     section = text.split(heading, 1)[1].split("\n## ", 1)[0]
-    assert "clin-nav-0.11.4.zip" in section
-    assert "clin-nav-0.11.4.manifest.json" in section
+    assert "clin-nav-0.11.5.zip" in section
+    assert "clin-nav-0.11.5.manifest.json" in section
     assert "clin-nav-0.7.0." not in section
     assert 'release_version="0.4.0"' in text
 

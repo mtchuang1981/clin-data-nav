@@ -9,14 +9,14 @@ It does not supply private schemas or claim validated clinical conclusions.
 
 ## Install in a project
 
-Verified public release: [v0.11.4](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.4).
-See the [release notes](docs/releases/0.11.4.md) and
-[download verification record](docs/verification/2026-11-30-v0.11.4-publication.md).
+Verified public release: [v0.11.5](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.5).
+See the [release notes](docs/releases/0.11.5.md) and
+[download verification record](docs/verification/2026-12-10-v0.11.5-publication.md).
 
 | Release asset | SHA-256 |
 | --- | --- |
-| [`clin-nav-0.11.4.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.4/clin-nav-0.11.4.zip) | `1a286facdfd9553387cb5e84d5c46760659270f87ffc85b2083390fdf2604d94` |
-| [`clin-nav-0.11.4.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.4/clin-nav-0.11.4.manifest.json) | `7f1c74f9246e3829260d7dca1ee2996286b9de5915474a39497958152b63725d` |
+| [`clin-nav-0.11.5.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.5/clin-nav-0.11.5.zip) | `a515b82533bbfa06257299ec3a07005f0c53a69d4595adcc2a4f08ddde875c61` |
+| [`clin-nav-0.11.5.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.5/clin-nav-0.11.5.manifest.json) | `f28c5bf87d9a9f3a3cd65fa77bd28bab76fe5801c951309f055fa3cedf90b9a7` |
 
 ```bash
 npx skills add mtchuang1981/clin-data-nav
@@ -86,7 +86,7 @@ publish a Plugin.
 | Report a security concern | [Security](SECURITY.md) |
 | Share a safe installation or task-completion self-report | [Community usability feedback](https://github.com/mtchuang1981/clin-data-nav/issues/new?template=usability-feedback.yml) |
 | Prepare an approved release | [Release process](docs/release.md) |
-| Review v0.11.5 candidate changes | [Static release notes](docs/releases/0.11.5.md) and [changelog](CHANGELOG.md) |
+| Review v0.11.5 changes | [Static release notes](docs/releases/0.11.5.md) and [changelog](CHANGELOG.md) |
 | Check current product guidance | [OpenAI Skills in ChatGPT](https://help.openai.com/en/articles/20001066) and [Codex Skill documentation](https://learn.chatgpt.com/docs/build-skills) |
 
 ## Evidence, public boundary, and limitations

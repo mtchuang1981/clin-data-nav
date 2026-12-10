@@ -9,13 +9,13 @@
 
 ## 安裝到專案
 
-已驗證的公開版本為 [v0.11.4](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.4)。
-詳見[版本說明](docs/releases/0.11.4.md)與[下載驗證紀錄](docs/verification/2026-11-30-v0.11.4-publication.md)。
+已驗證的公開版本為 [v0.11.5](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.11.5)。
+詳見[版本說明](docs/releases/0.11.5.md)與[下載驗證紀錄](docs/verification/2026-12-10-v0.11.5-publication.md)。
 
 | 發布產物 | SHA-256 |
 | --- | --- |
-| [`clin-nav-0.11.4.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.4/clin-nav-0.11.4.zip) | `1a286facdfd9553387cb5e84d5c46760659270f87ffc85b2083390fdf2604d94` |
-| [`clin-nav-0.11.4.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.4/clin-nav-0.11.4.manifest.json) | `7f1c74f9246e3829260d7dca1ee2996286b9de5915474a39497958152b63725d` |
+| [`clin-nav-0.11.5.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.5/clin-nav-0.11.5.zip) | `a515b82533bbfa06257299ec3a07005f0c53a69d4595adcc2a4f08ddde875c61` |
+| [`clin-nav-0.11.5.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.11.5/clin-nav-0.11.5.manifest.json) | `f28c5bf87d9a9f3a3cd65fa77bd28bab76fe5801c951309f055fa3cedf90b9a7` |
 
 ```bash
 npx skills add mtchuang1981/clin-data-nav
@@ -82,7 +82,7 @@ OpenAI 官方文件說明，Skill 會封裝操作指引、資源與選用指令�
 | 回報安全性問題 | [安全性說明](SECURITY.md) |
 | 回饋安裝或任務完成情形 | [社群使用回饋](https://github.com/mtchuang1981/clin-data-nav/issues/new?template=usability-feedback.zh-TW.yml) |
 | 準備經核准的發布 | [發布流程](docs/release.md) |
-| 查看 v0.11.5 候選版變更 | [版本說明](docs/releases/0.11.5.md)與[版本紀錄](CHANGELOG.zh-TW.md)（[英文完整紀錄](CHANGELOG.md)） |
+| 查看 v0.11.5 變更 | [版本說明](docs/releases/0.11.5.md)與[版本紀錄](CHANGELOG.zh-TW.md)（[英文完整紀錄](CHANGELOG.md)） |
 | 查核目前產品指引 | [OpenAI 的 ChatGPT Skills 說明](https://help.openai.com/en/articles/20001066)與[Codex Skill 文件](https://learn.chatgpt.com/docs/build-skills) |
 
 ## 證據、公開邊界與限制
