@@ -126,3 +126,26 @@ unapproved study parameters until the responsible investigator confirms them.
 [CodeQL](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48210089918)均通過。
 契約與版號維持原樣，這次指引尚未納入已發布的 `v0.11.4` 套件。
 私有機構端驗收與 Codex 受管理環境的 Windows 檔案操作問題仍列在[待辦清單](../optimization-backlog.md#目前待辦)。
+
+## 三院合成案例與離線鎖版檢查結案
+
+本輪核准結案。[PR #47](https://github.com/mtchuang1981/clin-data-nav/pull/47)
+已合併至 `main` 的 `cd4d9db`，本機 `main` 已同步。
+結案範圍為三院合成案例與離線一致性檢查。
+
+| 驗證 | 結果 |
+| --- | --- |
+| 三院合成諮詢 | 隔離試裝的 Codex 讀取新版指引，產出逐院候選碼審查表與人數變化摘要。B 院在申請者確認前維持 v1，題設確認納入 B-02 後才採用 v2。C 院最終人數維持未提供，結果逐院呈現。 |
+| 合成反例 | B 院未獲申請者確認，且 16 人與 35 人來自不同快照。回覆維持 v1，未將差額歸因於新增代碼。C 院受抑制的人數維持缺值。兩次複驗皆未呼叫 MCP 或查詢病人資料。 |
+| 離線鎖版 | 以清單 ID、確切版本與內容 SHA-256 核對模擬簽核及研究規格。已簽核 v1 通過，未簽核 v2、簽核後內容異動與 `latest` 均被拒絕。v2 補齊模擬簽核後可另行鎖定，原 v1 仍可用。 |
+| 本機測試 | 一般 Windows 主機完整測試 2,060 項通過、14 項跳過。合併後以與 `main` 相同的檔案重跑 16 項重點測試，均通過。 |
+| 合併後 CI | Windows、Ubuntu、跨平台套件比對與 CodeQL 全數通過。[跨平台驗證](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48579663068) · [CodeQL](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48579664727) |
+
+可重跑的公開證據包括[三院合成案例](../../evals/feasibility-consultation/cases.yaml)、
+[清單 manifest](../../evals/feasibility-consultation/three-site-codelist-manifest.json)、
+[研究規格鎖版範例](../../evals/feasibility-consultation/three-site-study-codelist.json)
+及[離線檢查器](../../scripts/check_codelist_lock.py)。
+
+機構端仍需驗收簽核身分與發布權限、已簽核歷史版本的保護與取回，以及研究程式
+在執行前強制鎖版並保留清單版本、雜湊與資料快照識別。這三項保留在
+[待辦清單](../optimization-backlog.md#目前待辦)。版號維持 `0.11.5`，現有安裝未改動。
