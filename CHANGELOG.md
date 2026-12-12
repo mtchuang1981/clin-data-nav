@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.12.0 - 2026-12-13
+
+### Reporting and reproducibility
+
+- Review observational study reports against STROBE, RECORD and RECORD-PE
+  on request. Link each finding to the supplied evidence or name the gap.
+- Track AI suggestions, verification and human decisions separately. Compare
+  the effective protocol and amendments with evidence from the actual run.
+- Check definition validation and count comparability by site. Assess
+  permission to pool results separately.
+- Add a three-site feasibility exercise and an offline codelist lock checker
+  to the source repository. The Skill ZIP includes the review guidance.
+
 ## 0.11.5 - 2026-12-10
 
 ### Guidance and verification
