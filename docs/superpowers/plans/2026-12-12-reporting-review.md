@@ -57,7 +57,7 @@
 - [x] 依 P1、P2 分組試答，再合併複驗。以隔離安裝實際產生中英回覆，逐項核對手工預期表、證據位置與錯誤情境。保留輸入版本、實際結果與差異。靜態檔案測試僅能證明規則與案例齊備。
 - [x] 各階段均須符合所有適用案例，無虛構證據、敏感內容外洩或未授權執行。缺失逐項修正後重驗。新指引須隨 ZIP 安裝可讀，原始碼專用工具與範例須標示取用方式。
 - [x] 在一般 Windows 主機執行 `python -m pytest -q`、`python scripts/validate_skill.py`、`python scripts/check_public_boundary.py`、`python scripts/package_skill.py --check-reproducible`。記錄跳過與失敗原因。
-- [ ] 建立 PR 後追蹤 Windows、Ubuntu、套件比對與 CodeQL。
+- [x] [PR #50](https://github.com/mtchuang1981/clin-data-nav/pull/50) 合併後，[Windows、Ubuntu、套件比對](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48994836977)與 [CodeQL](https://github.com/mtchuang1981/clin-data-nav/actions/runs/48994836642) 均通過。已隨 [v0.12.0 發布](../../verification/2026-12-13-v0.12.0-publication.md)。
 
 ## 本機驗收紀錄（2026-12-12）
 
