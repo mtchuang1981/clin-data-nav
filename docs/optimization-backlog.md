@@ -36,12 +36,17 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 
 開源專案的產品驗收採內部試用與合成複驗。16 人的探索性先導研究框架保留為日後有明確研究需求時的參考，未列入專案待辦或發布條件。
 
+## 下一輪公開開發規劃
+
+2026-12-12 已在本機實作五項文件檢查。P1 涵蓋研究報告完整性、AI 輔助研究紀錄與研究計畫版本一致性。P2 涵蓋變項及疾病定義的驗證證據、跨院分散式分析。使用者明確提出需求才載入。尚未發布，後續待 PR 與跨平台驗證。[功能規格](superpowers/specs/2026-12-12-reporting-review-design.md) · [開發與驗收紀錄](superpowers/plans/2026-12-12-reporting-review.md)
+
 ## 已完成的公開補強
 
 清理測試的證據限於所列的合成案例。歷史自然失敗的完整因果、跨目錄洩漏、長期 inode 重用及掃描後變動仍待證實。[歷史失敗紀錄](verification/2026-11-16-backlog-sync.md)與本機原始診斷均保留。
 
 | 項目 | 完成依據 |
 | --- | --- |
+| v0.11.5 公開發布結案 | 2026-12-12 核對正式發布、ZIP 與 manifest 雜湊、26 個封裝檔案的驗證紀錄與雙語文件。文件 PR #46 合併至 `20ff91f`，合併後 Windows、Ubuntu、套件比對與 CodeQL 均通過。[發布驗證紀錄](verification/2026-12-10-v0.11.5-publication.md) |
 | ClinNav 三院合成案例與離線鎖版檢查 | 核准結案。[PR #47](https://github.com/mtchuang1981/clin-data-nav/pull/47) 已合併至 `main` 的 `cd4d9db`。逐院候選碼與人數摘要、未簽核版本與異動內容的拒絕情境均驗證通過。合併後 Windows、Ubuntu、跨平台套件比對與 CodeQL 全數通過。[結案驗證紀錄](verification/2026-11-16-feasibility-consultation.md#三院合成案例與離線鎖版檢查結案) |
 | ClinNav 選用標準概念轉譯指引 | 2026-12-09 核准結案。[PR #43](https://github.com/mtchuang1981/clin-data-nav/pull/43) 已合併至 `main` 的 `f28f988`。逐院查證、申請者確認納排及不支援轉譯的處理均通過合成複驗。合併後 Windows、Ubuntu、跨平台套件比對與 CodeQL 均通過。[驗證與合併紀錄](verification/2026-11-16-feasibility-consultation.md#選用標準概念轉譯指引結案) |
 | v0.11.4 公開發布結案 | 正式發布、公開產物雜湊與雙語文件已核對，PR #37 合併後 CI 通過。隔離試裝的 26 個檔案逐位元組符合正式 manifest。Codex CLI `0.152.1`、搭配 MXC 的 `0.172.0`，以及從一般 Windows PowerShell 啟動並搭配 `elevated` 的 `0.172.0`，均實際載入並採用新版諮詢指引。先前從 Codex 工作階段啟動時的 `elevated` 沙箱佈建失敗仍待釐清。[發布驗證報告](verification/2026-11-30-v0.11.4-publication.md#isolated-installation-and-closeout) · [Elevated 補驗](verification/2026-11-30-v0.11.4-publication.md#elevated-sandbox-retest-from-powershell) |

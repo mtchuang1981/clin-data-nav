@@ -1,6 +1,6 @@
 ---
 name: clin-nav
-description: Use when a clinical-data, CDISC, ADaM, SDTM, PICO, RWD, RWE, causal, target-trial, SAS, SQL, R, EHR, claims, registry, OMOP, or TMUCRD question requires source navigation, terminology mapping, evidence ranking, a data contract, study-design routing, or an implementation specification.
+description: Use when a clinical-data, CDISC, ADaM, SDTM, PICO, RWD, RWE, causal, target-trial, SAS, SQL, R, EHR, claims, registry, OMOP, or TMUCRD question requires source navigation, terminology mapping, evidence ranking, a data contract, study-design routing, or an implementation specification. Also use for STROBE, RECORD or RECORD-PE reporting reviews, AI disclosure and clinical study reproducibility checks.
 ---
 
 # Clinical Data Research Navigator
@@ -15,6 +15,13 @@ Cite only sources actually reviewed. Distinguish confirmed facts from assumption
 Never invent institutional physical objects, current metadata, codes, joins, or availability.
 
 ## Select Output Depth
+
+For an explicit reporting, AI-use, protocol-to-run, phenotype evidence or
+distributed-study review, read `references/reporting-review.md`. Use
+`evidence navigation` for manuscript or evidence audits, `research design`
+for planned methods, and `implementation specification` for execution gates.
+Apply only requested checks within the selected shape. Keep routine
+consultations concise.
 
 For an initial request to review how to handle an unresolved feasibility
 consultation, use the coordinator brief in
