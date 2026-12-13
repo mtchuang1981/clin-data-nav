@@ -9,13 +9,13 @@
 
 ## 安裝到專案
 
-已驗證的公開版本為 [v0.12.0](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.12.0)。
-詳見[版本說明](docs/releases/0.12.0.md)與[下載驗證紀錄](docs/verification/2026-12-13-v0.12.0-publication.md)。
+已驗證的公開版本為 [v0.13.0](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.13.0)。
+詳見[版本說明](docs/releases/0.13.0.md)與[下載驗證紀錄](docs/verification/2026-12-13-v0.13.0-publication.md)。
 
 | 發布產物 | SHA-256 |
 | --- | --- |
-| [`clin-nav-0.12.0.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.12.0/clin-nav-0.12.0.zip) | `cc055b5a27cd2a6e3cd8b1def9789c16d6c9d3fffa50c67c7b1a7ce05008fb6b` |
-| [`clin-nav-0.12.0.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.12.0/clin-nav-0.12.0.manifest.json) | `18327daf5d6db6426fbc84d72e8dcd13a82c3709f0816fd4315cc5aa121de21b` |
+| [`clin-nav-0.13.0.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.13.0/clin-nav-0.13.0.zip) | `ceb04bd638e9c6904876bc2ae552c8b9dec9f169ef27784527436d3c2ca2fe9a` |
+| [`clin-nav-0.13.0.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.13.0/clin-nav-0.13.0.manifest.json) | `cd15092ad815d315d847561495287c58d88bb452deebaf2ae2495414cc0af70a` |
 
 ```bash
 npx skills add mtchuang1981/clin-data-nav
