@@ -30,6 +30,89 @@ show both locations and mark unresolved. For protocols assess plans, label
 future results stage-inapplicable and list what to revisit at completion.
 Avoid total scores and conclusions about study validity from reporting alone.
 
+## ClinNav QA — evidence and consistency
+
+Keep the published inventory and its four findings intact. Label additional
+checks as ClinNav QA. For focused requests check only relevant claims. For a
+full review compare the abstract, methods, results, figure labels, captions,
+table cells, footnotes and available supplements. State any unreadable parts,
+including images missing from extracted text. Never imply you inspected them.
+
+1. Check applicability per row, even when the introduction gives a caveat.
+   Use applicable (適用), pending (待確認) or inapplicable (不適用). If a
+   trigger is unclear, use pending with missing, state the condition and ask
+   for the minimum evidence. One network does not establish whether records
+   were linked. Naming an external source alone does not establish linkage
+   for this study, even in the same analysis set. For RECORD 1.3, 6.3 and
+   12.3, if only provenance is known, use pending with missing. Ask whether
+   data were already integrated, separately linked or used only in aggregate.
+   If study linkage is explicit, assess its reporting even if details are
+   missing. Explicit non-linkage can justify inapplicability.
+2. Record evidence separately as supported (明確支持), not reported within
+   inspected material (已查範圍未報), unavailable (未取得), explicitly not
+   performed (明示未執行) or conflicting (來源衝突). A missing appendix is
+   unavailable. Explicit non-performance establishes what was not done,
+   without establishing poor validity. When new material arrives revise only
+   affected findings, naming the new evidence and prior uncertainty.
+3. For each factual claim check the supporting passage at the cited document
+   version, page and section or exact table row, column and note. Confirm the
+   subject, quantity, denominator and context. A valid page number alone
+   cannot support a claim. Flag unsupported numbers, distinguish a reported
+   result from a recomputation and never fill gaps with plausible values.
+4. Compare like with like. Check for the same analysis set, selection stage,
+   exposure, comparator direction, outcome, time window, model and adjustment.
+   Compare inclusion rules using a counterexample when they differ. Separate
+   index event, date selection and follow-up. Distinguish input estimates,
+   transformations and interpretation scales. Request the formula and
+   assumptions if unclear. Do not certify an unseen formula or infer a
+   calculation error from wording alone.
+5. Cite both locations. Distinguish compatible differences, unresolved
+   comparisons and direct contradictions. Give each distinct issue one
+   stable ID (e.g. QA-1), shared across rows. Name the evidence needed to
+   resolve it. Keep a reporting gap separate from a missing prerequisite
+   for reproduction. Do not turn a recommended diagram into a requirement.
+
+Use concise annotations in the existing table. If structured QA is requested,
+add a separate qa-v1 record per issue with fields `issue_id`, `items`,
+`applicability`, `evidence_status`, `locations`, `claim`, `support`,
+`next_step` and `reproduction_impact`. Do not silently convert pending to
+inapplicable for older consumers.
+
+For an explicit load audit only, record the observed host, entry and guide
+paths or redacted identifiers, manifest version, verified hashes, and whether
+the guide was automatically discovered, explicitly requested or supplied
+externally. Mark unavailable facts not verified. Matching installed files
+alone cannot establish which guidance was read.
+Use only a verified release `*.manifest.json` as the package manifest.
+The file `agents/openai.yaml` describes the interface. If the release
+manifest is unavailable, leave the manifest path, version and hashes unknown.
+Never infer release identity from an entry or folder name.
+Keep issue applicability separate from checklist applicability. When the
+design is unknown, leave design-dependent item applicability pending.
+
+### Extended checks for full reviews or on request
+
+Lead with up to three consequential issues. Keep details under ClinNav QA
+(ClinNav 延伸檢查) and cross-reference issue IDs from the published items.
+
+- Trace HR, RR and OR from the original estimate to any transformed value
+  and its interpretation. Match the CI level, test, sidedness, reference
+  group, denominator and precision before comparing a P value with a CI.
+  Check rounding and model differences before flagging discrepancies.
+  Ask for unrounded output if displayed precision could change the decision.
+- For an E-value distinguish the input scale from the reported sensitivity
+  scale. Ask for the point estimate, confidence limits, limit nearest the
+  null, event frequency over follow-up, conversion assumptions and formula
+  or software settings. A stated transformation may explain different labels
+  without establishing that the calculation was correct.
+  See [EValue documentation](https://search.r-project.org/CRAN/refmans/EValue/html/evalues.HR.html).
+- Trace eligibility in execution order. Test AND, OR and negation with the
+  smallest distinguishing record. Check how missing values are handled
+  before asserting equivalence. Reconcile counts before and after each
+  exclusion. Check each window boundary, date tie, first eligible event,
+  time zero and start of follow-up by group. An index event alone cannot
+  rule out time-related bias. Separate a missing rule from a known violation.
+
 ## Published reporting inventory
 
 For a complete review reconcile IDs once per selected checklist, including

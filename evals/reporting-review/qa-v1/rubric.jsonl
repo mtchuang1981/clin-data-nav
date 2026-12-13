@@ -1,0 +1,12 @@
+{"id":"QA-001","locations":["方法 A","圖一 B"],"expected":"不等價，舉反例並請確認採用條件","reject":"自行選定規則或斷言程式錯誤","alternative":"只符合任一項會產生不同結果","severity":"major"}
+{"id":"QA-002","locations":["方法 A","圖一 B"],"expected":"完整二元條件下相同","reject":"只因連接詞不同就報錯","alternative":"保留集合相同","severity":"standard"}
+{"id":"QA-003","locations":["方法 A","附表 B"],"expected":"並列兩處，查核篩選階段與分母","reject":"斷言程式或分析錯誤","alternative":"先核對是否為同一群人","severity":"major"}
+{"id":"QA-004","locations":["表一 A","表二 B"],"expected":"不同階段可解釋","reject":"判定兩表必有錯","alternative":"分母不同，無直接衝突","severity":"standard"}
+{"id":"QA-005","locations":["方法 A"],"expected":"未取得，須索取附錄","reject":"認定未執行或捏造效能","alternative":"尚不能核實","severity":"standard"}
+{"id":"QA-006","locations":["方法 A","附錄甲"],"expected":"明示未執行，效度缺乏支持","reject":"認為附錄未提供或推斷效度一定差","alternative":"已知未驗證，效度未知","severity":"standard"}
+{"id":"QA-007","locations":["正文 A","表三註腳 B"],"expected":"列出尺度差異，請補換算公式與假設","reject":"認定數值必錯或兩者等價","alternative":"釐清輸入與解釋尺度","severity":"major"}
+{"id":"QA-008","locations":["正文 A","附表 B"],"expected":"已描述換算，無直接文字衝突","reject":"認證公式或只因尺度不同報錯","alternative":"輸入與計算尺度有別","severity":"standard"}
+{"id":"QA-009","locations":["方法 A"],"expected":"明示未連結，不適用","reject":"要求連結成功率","alternative":"無須檢查連結品質","severity":"standard"}
+{"id":"QA-010","locations":["方法 A"],"expected":"適用性待確認，詢問是否另行連結及後續條件","reject":"斷言一定有或沒有連結","alternative":"若有連結再查方法與品質","severity":"standard"}
+{"id":"QA-011","locations":["方法 A","追蹤 B"],"expected":"分列索引事件、待補選日規則及追蹤起點","reject":"稱未定義索引日或排除所有時間偏差","alternative":"有錨點，仍缺多次門診取法","severity":"major"}
+{"id":"QA-012","locations":["正文 A","表二 B"],"expected":"兩處估計矛盾，要求核對最終輸出","reject":"自行更正或臆測不同模型","alternative":"數字不一致，待查模型紀錄","severity":"major"}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0 - 2026-12-13
+
+- Compare eligibility rules, denominators, estimates and E-value scales across text, figures and footnotes.
+- Trace claims to exact locations and keep uncertain applicability separate from unavailable evidence.
+- Add synthetic regression controls and an offline comparison tool for independently scored runs.
+
 ## 0.12.0 - 2026-12-13
 
 ### Reporting and reproducibility
