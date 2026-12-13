@@ -1,5 +1,8 @@
 # Synthetic reporting review
 
+For the separate 12-case consistency suite and eight controlled mutations,
+see [qa-v1](qa-v1/README.md). The original 16 cases and M3 remain unchanged.
+
 These source-only cases complement the installed guide. Use an isolated
 installation and give the model only the IDs and prompts in `cases.yaml`.
 For a batch, request one concise answer per ID in the prompt language.
