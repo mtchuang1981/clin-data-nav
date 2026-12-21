@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.0 - 2026-12-21
+
+- Added offline candidate search with a pinned knowledge pack, optional Groundworkers replay and exhaustive comparison of supplied vectors.
+- Added 320 synthetic SQL reference checks. Site confirmation and applicant review remain required.
+
 ## 0.13.0 - 2026-12-13
 
 - Compare eligibility rules, denominators, estimates and E-value scales across text, figures and footnotes.

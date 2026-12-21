@@ -1,0 +1,13 @@
+{
+  "query": "alpha",
+  "scope": {
+    "pack": "demo",
+    "version": "1",
+    "site": "A",
+    "vocabulary": "SYN",
+    "release": "2026-12",
+    "domain": "Procedure"
+  },
+  "model": "synthetic-v1",
+  "vector": [1, 0]
+}

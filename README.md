@@ -86,7 +86,7 @@ publish a Plugin.
 | Report a security concern | [Security](SECURITY.md) |
 | Share a safe installation or task-completion self-report | [Community usability feedback](https://github.com/mtchuang1981/clin-data-nav/issues/new?template=usability-feedback.yml) |
 | Prepare an approved release | [Release process](docs/release.md) |
-| Review v0.13.0 changes | [Static release notes](docs/releases/0.13.0.md) and [changelog](CHANGELOG.md) |
+| Review v0.14.0 changes | [Static release notes](docs/releases/0.14.0.md) and [changelog](CHANGELOG.md) |
 | Check current product guidance | [OpenAI Skills in ChatGPT](https://help.openai.com/en/articles/20001066) and [Codex Skill documentation](https://learn.chatgpt.com/docs/build-skills) |
 
 ## Evidence, public boundary, and limitations
@@ -142,6 +142,7 @@ Without an approved Adapter, current metadata, parameters, and fixtures, an
 implementation request remains `SPECIFICATION ONLY — NOT EXECUTABLE` and must
 not invent local tables, columns, joins, codes, or production-ready logic.
 Incomplete requests receive question clarification and a missing-information
-list rather than fabricated certainty. The installed instruction-only
-Skill does not require Python. Python 3.11 is for repository contributor and
-release tooling described in [CONTRIBUTING.md](CONTRIBUTING.md).
+list rather than fabricated certainty. Using the guidance alone does not require Python. The optional v0.14.0
+offline helper `scripts/vocabulary_search.py` uses Python 3.11.
+See the [synthetic walkthrough](evals/feasibility-consultation/vocabulary-review.md)
+and [contributor setup](CONTRIBUTING.md).

@@ -1,0 +1,55 @@
+{
+  "schema": "vocabulary-pack-v1",
+  "scope": {
+    "pack": "demo",
+    "version": "1",
+    "site": "A",
+    "vocabulary": "SYN",
+    "release": "2026-12",
+    "domain": "Procedure"
+  },
+  "model": "synthetic-v1",
+  "entries": [
+    {
+      "id": 101,
+      "code": "S",
+      "name": "alpha scan",
+      "synonyms": [
+        "first exam",
+        "shared"
+      ],
+      "vector": [
+        1,
+        0
+      ],
+      "active": true,
+      "source": "table A row 1"
+    },
+    {
+      "id": 102,
+      "code": "N",
+      "name": "other scan",
+      "synonyms": [
+        "shared"
+      ],
+      "vector": [
+        0.8,
+        0.6
+      ],
+      "active": true,
+      "source": "table A row 2"
+    },
+    {
+      "id": 103,
+      "code": "O",
+      "name": "retired",
+      "synonyms": [],
+      "vector": [
+        1,
+        0
+      ],
+      "active": false,
+      "source": "table A row 3"
+    }
+  ]
+}
