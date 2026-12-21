@@ -9,15 +9,14 @@
 
 ## 執行環境界線
 
-原始碼封裝器與嚴格安裝器以 [`0.13.0`](releases/0.13.0.md) 為目標。
+原始碼封裝器與嚴格安裝器以 [`0.14.0`](releases/0.14.0.md) 為目標。
 使用嚴格安裝器安裝版本化 ZIP 時，請使用相符版本的原始碼。
 已驗證的 `v0.13.0` 產物請依下方步驟安裝。
 [發布紀錄](verification/2026-12-13-v0.13.0-publication.md)列有實際下載的產物雜湊與核對結果。
 
-安裝後只包含操作指引與參考文件的 Skill 不需要 Python。它由 Markdown、YAML
-詮釋資料及代理程式產品讀取的參考文件組成。只有執行本儲存庫的貢獻、驗證、
-封裝、發布查核及嚴格原始碼安裝工具時，才需要 Python 3.11；設定方式請見
-[CONTRIBUTING.md](../CONTRIBUTING.md)。
+只使用技能指引不需要 Python。v0.14.0 選用的離線工具
+`scripts/vocabulary_search.py` 使用 Python 3.11。
+詳見[合成案例操作說明](../evals/feasibility-consultation/vocabulary-review.md)與[貢獻指南](../CONTRIBUTING.md)。
 
 ## 選用的 OMOP v5.4 中繼資料連接器
 

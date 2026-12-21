@@ -11,17 +11,16 @@ Only when developing or auditing this repository, use the source-checkout path.
 
 ## Runtime boundary
 
-Source-checkout tools target [`0.13.0`](releases/0.13.0.md). Use the matching
+Source-checkout tools target [`0.14.0`](releases/0.14.0.md). Use the matching
 source version when installing a versioned ZIP with the strict installer.
 For the verified `v0.13.0` assets, use the procedure below. The
 [publication record](verification/2026-12-13-v0.13.0-publication.md) gives the
 downloaded artifact hashes and verification details.
 
-The instruction-only installed Skill does not require Python. It consists of
-Markdown, YAML metadata, and references read by the supporting agent product.
-Python 3.11 is required only for this repository's contributor, validation,
-packaging, release-verification, and strict source-checkout installation tools;
-see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Using the guidance alone does not require Python. The optional v0.14.0
+offline helper `scripts/vocabulary_search.py` uses Python 3.11.
+See the [synthetic walkthrough](../evals/feasibility-consultation/vocabulary-review.md)
+and [contributor setup](../CONTRIBUTING.md).
 
 ## Optional OMOP v5.4 metadata connector
 

@@ -1,0 +1,60 @@
+{
+  "scope": {
+    "pack": "demo",
+    "version": "1",
+    "site": "A",
+    "vocabulary": "SYN",
+    "release": "2026-12",
+    "domain": "Procedure"
+  },
+  "result": {
+    "query": "alpha",
+    "constraints": {
+      "domain_id": "Procedure",
+      "vocabulary_id": "SYN",
+      "standard_only": false,
+      "active_only": true,
+      "parent_ids": null
+    },
+    "channels": {
+      "exact": {
+        "available": true,
+        "count": 1
+      },
+      "normalized": {
+        "available": true,
+        "count": 1
+      },
+      "fulltext": {
+        "available": true,
+        "count": 1
+      },
+      "embedding": {
+        "available": true,
+        "requested": 5,
+        "returned": 1,
+        "dropped_not_in_vocabulary": 0
+      }
+    },
+    "standardized_candidates": [],
+    "candidate_union": [
+      {
+        "concept_id": 101,
+        "concept_code": "S",
+        "concept_name": "alpha scan",
+        "domain_id": "Procedure",
+        "vocabulary_id": "SYN",
+        "retrieved_by": [
+          "exact",
+          "normalized",
+          "fulltext",
+          "embedding"
+        ]
+      }
+    ],
+    "warnings": [
+      "Synthetic short channel"
+    ],
+    "status": "ok"
+  }
+}
