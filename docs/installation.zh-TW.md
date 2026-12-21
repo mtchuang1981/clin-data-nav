@@ -3,7 +3,7 @@
 [English](installation.md)
 
 建議使用 `npx skills add`，把 Skill 安裝在要使用它的專案中。目前
-已驗證的 Release 是 `v0.13.0`；下方提供確切的 `clin-nav` 產物核對與安裝
+已驗證的 Release 是 `v0.14.0`；下方提供確切的 `clin-nav` 產物核對與安裝
 方式。不可變的 v0.6.0 Release 仍可作為歷史版本取得；v0.4.0 ZIP 內容則僅
 供歷史驗證參考，不是安裝方式。開發或稽核本儲存庫時，才使用原始碼簽出安裝。
 
@@ -11,8 +11,8 @@
 
 原始碼封裝器與嚴格安裝器以 [`0.14.0`](releases/0.14.0.md) 為目標。
 使用嚴格安裝器安裝版本化 ZIP 時，請使用相符版本的原始碼。
-已驗證的 `v0.13.0` 產物請依下方步驟安裝。
-[發布紀錄](verification/2026-12-13-v0.13.0-publication.md)列有實際下載的產物雜湊與核對結果。
+已驗證的 `v0.14.0` 產物請依下方步驟安裝。
+[發布紀錄](verification/2026-12-21-v0.14.0-publication.md)列有實際下載的產物雜湊與核對結果。
 
 只使用技能指引不需要 Python。v0.14.0 選用的離線工具
 `scripts/vocabulary_search.py` 使用 Python 3.11。
@@ -147,18 +147,18 @@ npx skills update clin-nav --project --yes
 接著再用 `/skills` 確認。若顯示的行為仍是舊版，請依下方對應階段排解，
 不要直接重複安裝。
 
-## 目前已驗證的 v0.13.0 Release 產物核對
+## 目前已驗證的 v0.14.0 Release 產物核對
 
 這些檢查識別已核對的發布位元組，不代表平台強制的 Release 不可變保護。
 2026-12-13 的 GitHub API 回報此 Release 為 `immutable: false`。
 Publisher 會拒絕既有 Release，本流程不移動已發布 tag 或取代附件；
 這是發布政策，不是平台鎖定。
 
-目前已驗證的 Release 是 `v0.13.0`。確切的已發布產物為
-`clin-nav-0.13.0.zip` 與 `clin-nav-0.13.0.manifest.json`。下列指令會從同一個
+目前已驗證的 Release 是 `v0.14.0`。確切的已發布產物為
+`clin-nav-0.14.0.zip` 與 `clin-nav-0.14.0.manifest.json`。下列指令會從同一個
 已發布 Release 下載兩個產物，先用已發布的 SHA-256 核對 manifest，再用
 已發布的 SHA-256 與 manifest 內的 `archive_sha256` 交叉核對 ZIP，通過後才
-安裝。這些值綁定可重現的 v0.13.0 產物，以及 tagged source 通過的
+安裝。這些值綁定可重現的 v0.14.0 產物，以及 tagged source 通過的
 Linux／Windows 套件比對結果。
 
 先前的 [v0.9.0](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.9.0) 仍可取得，既有產物不變。
@@ -167,11 +167,11 @@ v0.4.0 套件則保留於下方，僅供歷史驗證參考。
 PowerShell：
 
 ```powershell
-$releaseVersion = "0.13.0"
+$releaseVersion = "0.14.0"
 $archiveName = "clin-nav-$releaseVersion.zip"
 $manifestName = "clin-nav-$releaseVersion.manifest.json"
-$expectedArchiveSha256 = "ceb04bd638e9c6904876bc2ae552c8b9dec9f169ef27784527436d3c2ca2fe9a"
-$expectedManifestSha256 = "cd15092ad815d315d847561495287c58d88bb452deebaf2ae2495414cc0af70a"
+$expectedArchiveSha256 = "ea402ea01de80e96cf56099bbc48dab018fba40bc3992f54a5333d6a3de992bf"
+$expectedManifestSha256 = "0e6b780561fa7adf3bd6752cced25fd51f9bf2dc4735907ab46f0b24828968c4"
 $releaseBase = "https://github.com/mtchuang1981/clin-data-nav/releases/download/v$releaseVersion"
 Invoke-WebRequest "$releaseBase/$archiveName" -OutFile $archiveName
 Invoke-WebRequest "$releaseBase/$manifestName" -OutFile $manifestName
@@ -186,7 +186,7 @@ if ($actualArchiveSha256 -ne $expectedArchiveSha256) { throw "Archive SHA-256 mi
 
 $skillsRoot = Join-Path (Get-Location) ".agents/skills"
 $skillDirectory = Join-Path $skillsRoot "clin-nav"
-$stagingDirectory = Join-Path $skillsRoot ".clin-nav-v0.13.0-staged"
+$stagingDirectory = Join-Path $skillsRoot ".clin-nav-v0.14.0-staged"
 if (Test-Path $skillDirectory) { throw "Installation already exists" }
 if (Test-Path $stagingDirectory) { throw "Staging directory already exists" }
 New-Item -ItemType Directory -Path $skillsRoot -Force | Out-Null
@@ -199,11 +199,11 @@ Move-Item -LiteralPath $stagingDirectory -Destination $skillDirectory
 POSIX shell：
 
 ```bash
-release_version="0.13.0"
+release_version="0.14.0"
 archive_name="clin-nav-$release_version.zip"
 manifest_name="clin-nav-$release_version.manifest.json"
-expected_archive_sha256="ceb04bd638e9c6904876bc2ae552c8b9dec9f169ef27784527436d3c2ca2fe9a"
-expected_manifest_sha256="cd15092ad815d315d847561495287c58d88bb452deebaf2ae2495414cc0af70a"
+expected_archive_sha256="ea402ea01de80e96cf56099bbc48dab018fba40bc3992f54a5333d6a3de992bf"
+expected_manifest_sha256="0e6b780561fa7adf3bd6752cced25fd51f9bf2dc4735907ab46f0b24828968c4"
 release_base="https://github.com/mtchuang1981/clin-data-nav/releases/download/v$release_version"
 curl -fL "$release_base/$archive_name" -o "$archive_name"
 curl -fL "$release_base/$manifest_name" -o "$manifest_name"
@@ -224,7 +224,7 @@ test "$actual_archive_sha256" = "$expected_archive_sha256" || { echo "Archive SH
 
 skills_root="$PWD/.agents/skills"
 skill_directory="$skills_root/clin-nav"
-staging_directory="$skills_root/.clin-nav-v0.13.0-staged"
+staging_directory="$skills_root/.clin-nav-v0.14.0-staged"
 test ! -e "$skill_directory" || { echo "Installation already exists" >&2; exit 1; }
 test ! -e "$staging_directory" || { echo "Staging directory already exists" >&2; exit 1; }
 mkdir -p "$skills_root"
