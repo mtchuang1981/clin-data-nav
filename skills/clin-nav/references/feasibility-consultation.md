@@ -213,6 +213,81 @@ response. An explicit input error can be corrected within the same authorized
 scope; it is not evidence of data absence or permission to broaden access.
 This rule does not relax connector-specific no-retry or capability rules.
 
+## Can the proposed count answer the question?
+
+Use only the checks that affect this decision. Keep the brief short. State
+what the supplied evidence supports, what could change the denominator and
+who can resolve the gap. These checks add no tool calls or permissions.
+
+### Verify the active session
+
+When a particular build matters, compare the active session's reported
+delivery or build identity with an independently supplied release reference.
+Two builds can share a version. A process can match its own files while
+pointing to an older installation. A fresh session verifies only itself.
+If identities differ, flag the mismatch and request reconnection and a new
+check in the affected session. If either identity is missing, leave the
+comparison unverified. Report runtime availability separately from a test run.
+
+### Separate support from availability
+
+Distinguish what a tool supports, what the approved environment enables, and
+what the relevant sources actually cover. A simulated period or successful
+compilation cannot establish live coverage. Carry warnings into the decision.
+When a required period is entirely absent, withhold the requested count.
+For partial coverage, identify affected sites, dates and classifications.
+Keep any narrower question separate and obtain approval before changing scope.
+
+### Check coverage for each measurement
+
+For each site compare the required interval, including lookback, with the
+source table and the specific measurement. A quiet table check can miss a
+later measurement start or an internal gap. Check the inputs, units and
+linkage required by any approved derived route. Distinguish known gaps from
+unknown boundaries. Year-only evidence cannot establish an exact start day.
+Even complete capture at a site cannot establish that an individual was tested.
+
+### Select the qualifying event before the date
+
+Apply the period, care setting and diagnosis to the same encounter before
+selecting the earliest qualifying event. A shared date alone cannot link
+visits. Keep an unknown setting unresolved. If the setting filter is
+unsupported, name the missing capability and withhold the original answer.
+Anchor baseline checks to the selected date. Do not move it to rescue a
+failed baseline or extend the setting restriction to other sources unless
+the approved definition requires it.
+
+### Preserve unknown results
+
+For a numeric test, missing or uninterpretable evidence remains unknown
+under negation. Do not infer normality, no disease or no exposure from
+missing capture. If the rule specifies the latest observation, do not
+backfill an earlier value. A true independent OR branch can still qualify
+the record. Under three-valued logic, false AND unknown is false, while
+true AND unknown remains unknown. Preserve the missing result separately
+from the overall decision and explain which condition determined it.
+
+### Bind the run to the reviewed output
+
+Use the existing compiler gates. Match the reviewed specification and
+program digests to the manifest and execution evidence. A filename or
+success message alone cannot bind a run. Reassess changed inputs and
+require a fresh approved test when the mapping or program changes.
+Report missing evidence explicitly. A matched synthetic pass alone cannot
+establish real counts, execution rights or validated status.
+
+### Reconcile the report before release
+
+Check permitted report contents against the reviewed site, period, unit,
+group rules and denominator. For comparable, visible counts, reconcile
+entrants minus retained with all mutually exclusive first-failure reasons
+at that step. Do not sum overlapping reasons to infer a count of people.
+Request a distinct count or an authorized first-failure breakdown instead.
+A workbook opening successfully proves no such agreement.
+Hold inconsistent results for review without inventing a balancing category.
+Never treat withheld values as zero or derive them from totals. If visible
+totals could expose a hidden cell, hold the breakdown for disclosure review.
+
 ## Progress and feasibility boundaries
 
 Beside the single code-maturity label, describe progress in ordinary language
