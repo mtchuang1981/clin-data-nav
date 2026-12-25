@@ -36,6 +36,12 @@ PR #19 修正驗證（2026-11-17，Python 3.11.9）：本機完整測試 1,996 p
 
 開源專案的產品驗收採內部試用與合成複驗。16 人的探索性先導研究框架保留為日後有明確研究需求時的參考，未列入專案待辦或發布條件。
 
+## v0.14.1 公開版結案
+
+2026-12-25，[PR #58](https://github.com/mtchuang1981/clin-data-nav/pull/58) 合併至 `main` 的 `7f9506d`。合併前後的 Windows、Ubuntu、套件比對及 CodeQL 均通過。[正式發布](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.14.1)的 ZIP 和 manifest 均與候選檔相符。雙語 README 與安裝指南已更新。
+
+完成 v0.14.0 備份及還原測試。更新後 28 個檔案均與正式 manifest 逐位元組相符。獨立 Codex CLI 0.152.1 已讀取使用者層級的入口與新版諮詢指引，合成案例通過。內建 CLI 0.180.0 的執行服務無法啟動讀檔程序，未列為載入通過。詳見[發布與驗收紀錄](verification/2026-12-25-v0.14.1-publication.md)。既有五項待辦維持原狀。
+
 ## v0.14.0 公開版結案
 
 2026-12-21 正式結案。[PR #56](https://github.com/mtchuang1981/clin-data-nav/pull/56) 合併至 `main` 的 `7b686f1`，合併前後的 Windows、Ubuntu、套件比對與 CodeQL 均通過。[正式發布](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.14.0)的 ZIP 與 manifest 雜湊均符合候選產物。雙語 README 與安裝指南已同步版本、下載連結與 SHA-256。
