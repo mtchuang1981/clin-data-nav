@@ -9,13 +9,13 @@
 
 ## 安裝到專案
 
-已驗證的公開版本為 [v0.14.0](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.14.0)。
-詳見[版本說明](docs/releases/0.14.0.md)與[下載驗證紀錄](docs/verification/2026-12-21-v0.14.0-publication.md)。
+已驗證的公開版本為 [v0.14.1](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.14.1)。
+詳見[版本說明](docs/releases/0.14.1.md)與[下載驗證紀錄](docs/verification/2026-12-25-v0.14.1-publication.md)。
 
 | 發布產物 | SHA-256 |
 | --- | --- |
-| [`clin-nav-0.14.0.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.14.0/clin-nav-0.14.0.zip) | `ea402ea01de80e96cf56099bbc48dab018fba40bc3992f54a5333d6a3de992bf` |
-| [`clin-nav-0.14.0.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.14.0/clin-nav-0.14.0.manifest.json) | `0e6b780561fa7adf3bd6752cced25fd51f9bf2dc4735907ab46f0b24828968c4` |
+| [`clin-nav-0.14.1.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.14.1/clin-nav-0.14.1.zip) | `47930a1b8f1399949f0922d24753369c888798d0699c5233869128861a8cad5b` |
+| [`clin-nav-0.14.1.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.14.1/clin-nav-0.14.1.manifest.json) | `d93f086c3031ffcf044dac924a09297224e25d32ed7ecef7808dfa23969452a2` |
 
 ```bash
 npx skills add mtchuang1981/clin-data-nav
@@ -82,7 +82,7 @@ OpenAI 官方文件說明，Skill 會封裝操作指引、資源與選用指令�
 | 回報安全性問題 | [安全性說明](SECURITY.md) |
 | 回饋安裝或任務完成情形 | [社群使用回饋](https://github.com/mtchuang1981/clin-data-nav/issues/new?template=usability-feedback.zh-TW.yml) |
 | 準備經核准的發布 | [發布流程](docs/release.md) |
-| 查看 v0.14.1 變更 | [候選版說明](docs/releases/0.14.1.md)與[版本紀錄](CHANGELOG.zh-TW.md)（[英文完整紀錄](CHANGELOG.md)） |
+| 查看 v0.14.1 變更 | [版本說明](docs/releases/0.14.1.md)與[版本紀錄](CHANGELOG.zh-TW.md)（[英文完整紀錄](CHANGELOG.md)） |
 | 查核目前產品指引 | [OpenAI 的 ChatGPT Skills 說明](https://help.openai.com/en/articles/20001066)與[Codex Skill 文件](https://learn.chatgpt.com/docs/build-skills) |
 
 ## 證據、公開邊界與限制
@@ -125,6 +125,6 @@ RWD 不會自動成為 RWE。只有具備必要設計欄位的因果比較問題
 缺少核准的 Adapter、現行詮釋資料、參數或 fixture 時，實作要求會維持
 `SPECIFICATION ONLY — NOT EXECUTABLE`，不得臆造本地資料表、欄位、join、
 代碼或可直接上線的邏輯。資訊不足時，Skill 會先釐清問題，再提供缺少資訊清單，
-不會捏造確定答案。只使用技能指引不需要 Python。v0.14.0 選用的離線工具
+不會捏造確定答案。只使用技能指引不需要 Python。v0.14.1 選用的離線工具
 `scripts/vocabulary_search.py` 使用 Python 3.11。
 詳見[合成案例操作說明](evals/feasibility-consultation/vocabulary-review.md)與[貢獻指南](CONTRIBUTING.md)。
