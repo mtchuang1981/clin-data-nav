@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.1 - 2026-12-25
+
+- Clarified how to verify the active session, check measurement coverage by site, select the qualifying encounter and handle unknown results.
+- Added guidance on matching runs to reviewed programs, reconciling counts and protecting suppressed cells. Added 18 synthetic consultation scenarios to the repository.
+
 ## 0.14.0 - 2026-12-21
 
 - Added offline candidate search with a pinned knowledge pack, optional Groundworkers replay and exhaustive comparison of supplied vectors.
