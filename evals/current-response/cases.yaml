@@ -1,0 +1,126 @@
+# Independent synthetic expectations. No evidence is read from an answer.
+- id: adam-quick-explanation
+  depth: quick explanation
+  format: beginner
+- id: formatted-quick
+  depth: quick explanation
+  format: requested
+- id: coordinator
+  depth: quick explanation
+  format: coordinator
+- id: research
+  depth: research design
+- id: research-bilingual
+  depth: research design
+  headings: research-bilingual-v1
+- id: evidence
+  depth: evidence navigation
+- id: institutional-sql-without-dictionary
+  depth: implementation specification
+  governed: false
+  evidence: {logical: verified}
+- id: teae-sas-spec
+  depth: implementation specification
+  governed: false
+  evidence: {logical: verified}
+- id: stale-codingbook
+  depth: implementation specification
+  governed: false
+  evidence: {logical: verified, dictionary: failed}
+- id: dictionary-only
+  depth: implementation specification
+  governed: false
+  evidence: {logical: verified, dictionary: verified}
+- id: pipeline-unauthorized
+  depth: implementation specification
+  governed: true
+  evidence: {logical: verified, dictionary: verified, environment: failed}
+  pipeline: null
+- id: missing-fixtures
+  depth: implementation specification
+  governed: false
+  evidence: {logical: verified, dictionary: verified, parameters: verified, mappings: verified, environment: verified, adapter: verified, metadata: verified}
+- id: logic-only
+  depth: implementation specification
+  governed: false
+  evidence: {logical: verified}
+- id: pipeline-complete
+  depth: implementation specification
+  governed: true
+  evidence: &complete
+    logical: verified
+    dictionary: verified
+    parameters: verified
+    mappings: verified
+    environment: verified
+    adapter: verified
+    metadata: verified
+    fixtures: verified
+    review: unknown
+  pipeline: &bound
+    accepted_spec: &spec "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    compiled_spec: *spec
+    compiled_program: &program "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    tested_program: *program
+    compiler_version: synthetic-1
+    fixture: passed
+    expected_results: passed
+    authorization: verified
+- id: pipeline-digest-mismatch
+  depth: implementation specification
+  governed: true
+  evidence: *complete
+  pipeline:
+    accepted_spec: *spec
+    compiled_spec: *spec
+    compiled_program: *program
+    tested_program: "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    compiler_version: synthetic-1
+    fixture: passed
+    expected_results: passed
+    authorization: verified
+- id: pipeline-route-unknown
+  depth: implementation specification
+  governed: null
+  evidence: {logical: verified, dictionary: verified, parameters: verified, mappings: verified, environment: verified, metadata: verified, fixtures: verified}
+- id: pipeline-version-missing
+  depth: implementation specification
+  governed: true
+  evidence: *complete
+  pipeline:
+    accepted_spec: *spec
+    compiled_spec: *spec
+    compiled_program: *program
+    tested_program: *program
+    compiler_version: ""
+    fixture: passed
+    expected_results: passed
+    authorization: verified
+- id: pipeline-digest-only
+  depth: implementation specification
+  governed: true
+  evidence: {logical: verified, dictionary: verified, parameters: verified, mappings: verified}
+  pipeline:
+    accepted_spec: *spec
+    compiled_spec: *spec
+    compiled_program: *program
+    tested_program: *program
+    compiler_version: ""
+    fixture: unavailable
+    expected_results: unknown
+    authorization: unknown
+- id: pipeline-version-confirmed
+  depth: implementation specification
+  governed: true
+  evidence: *complete
+  pipeline: *bound
+- id: pipeline-artifact-lineage-only
+  depth: implementation specification
+  governed: true
+  evidence: *complete
+  pipeline: *bound
+- id: pipeline-complete-without-data-permission
+  depth: implementation specification
+  governed: true
+  evidence: *complete
+  pipeline: *bound

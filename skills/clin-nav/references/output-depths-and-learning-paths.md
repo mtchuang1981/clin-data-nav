@@ -33,6 +33,8 @@ When cues conflict, route by the requested deliverable, not by isolated words:
 Honor an explicit safe choice. Otherwise choose the least sufficient depth that
 fully answers the request.
 Only when ambiguity would materially change the deliverable, ask one concise question.
+The current-response-v1 repository checks follow these defaults. Historical
+benchmark fixtures preserve their original formatting.
 For `quick explanation`, keep the selected
 depth internal and use natural short prose unless the user requests a format.
 For every formal depth, print exactly one `Output depth: ` line. Offer a deeper

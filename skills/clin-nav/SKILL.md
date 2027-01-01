@@ -16,6 +16,17 @@ Never invent institutional physical objects, current metadata, codes, joins, or 
 
 ## Select Output Depth
 
+A readiness decision for a concrete case ("判斷成熟度", "可否編譯或執行",
+fixture mismatch, or a requested upgrade) always uses the implementation
+specification below, even for a short answer. A definition of a maturity
+term alone can be a quick explanation. Read this entry in full before routing.
+
+判斷個案時只採計題目明示的證據。未確認受管路徑時，不得推定豁免。
+規格與程式摘要相符、授權測試通過，都不能補足路徑宣告、適用範圍、
+工具授權或編譯器版本。Adapter 版本不能代替編譯器版本。任一項待確認，
+最多為 `parameterized`，且仍須滿足前級條件。未明示字典核准時最多為
+`conceptual`。逐項列出缺口，資料血緣和程式來源分開交代。
+
 For an explicit reporting, AI-use, protocol-to-run, phenotype evidence or
 distributed-study review, read `references/reporting-review.md`. Use
 `evidence navigation` for manuscript or evidence audits, `research design`
@@ -212,6 +223,50 @@ Metadata-only verification cannot make code
 `executable` or `validated`.
 
 ## Apply the Execution Gate
+
+For a case-specific maturity or permission decision, use this exact response
+structure, even if only a brief verdict was requested. Keep each item concise.
+Start with the depth line, retain the English labels in Chinese answers, and
+replace every bracketed instruction. Render as ordinary Markdown outside fences.
+
+```text
+Output depth: implementation specification
+Decision: [decision]
+Confirmed facts: [given facts]
+Assumptions: [assumptions or none]
+Limitations: [limits]
+Sources actually consulted: [reviewed sources or Current request only]
+
+## Governing evidence
+[authority and scope]
+## Data contract
+[Include each item even in a readiness-only review. Mark missing details as pending.
+Population and derivation: study population, selection and derivation rules.
+Inputs: logical roles, grain, keys, join cardinality, coverage, types and time.
+Terminology: code system, version and unresolved concept parameters.
+Outputs: allowed outputs, disclosure, lineage and acceptance tests.]
+## Code maturity
+[one exact label on a line by itself]
+## Validation gaps
+[unmet conditions and how to resolve them]
+## Execution gate
+[explicit decision and required restriction when blocked]
+```
+
+For an implementation specification, check the cumulative prerequisites in
+`references/execution-contract.json`. Unknown or failed prerequisites block
+promotion. Keep one standalone maturity value under Code maturity. Give
+substantive content under each required heading, including unresolved mappings
+and the evidence needed to close each gap. Never imply a higher maturity elsewhere.
+Check route status before evaluating successful tests. Treat paired specification
+and program digests as a compiler signal. Require affirmative evidence of an
+approved, applicable route, authorized operations and a recorded compiler version
+unless a non-compiler route is explicitly confirmed. Report missing items in
+Validation gaps. In Data contract, trace source versions through mappings and
+derivations to outputs, marking pending data lineage even if artifact binding passed.
+If using local checks, see `references/institutional-adapter-contract.md` for
+`scripts/execution_gate.py` and `scripts/pipeline_evidence.py`. These offline
+checks confer no access or execution rights.
 
 The execution restrictions apply at every depth: never label code executable
 without current metadata and tests, and do not use a depth label to bypass a

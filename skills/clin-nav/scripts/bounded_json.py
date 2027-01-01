@@ -6,6 +6,8 @@ import math
 from pathlib import Path
 from typing import BinaryIO
 
+EVIDENCE_MAX_BYTES = 262144
+
 
 def _positive(value: object) -> None:
     if type(value) is not int or value <= 0:

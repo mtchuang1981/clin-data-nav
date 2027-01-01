@@ -8,10 +8,10 @@ import json
 import re
 from urllib.parse import urlsplit
 
-from bounded_json import parse_strict_json
+from bounded_json import EVIDENCE_MAX_BYTES as MAX_BYTES, parse_strict_json
 from evidence_ledger import ID_PATTERN, validate_evidence_ledger, summarize_evidence_ledger
 
-MAX_BYTES = 262144
+
 TOP = {"schema_version", "ledger_id", "ledger_sha256", "checked_on", "sources", "claims"}
 SOURCE = {"source_id", "retrieval_url", "access_status", "authority_role", "use_scope", "version_status", "status_basis_url", "newer_source_search", "notes"}
 SEARCH = {"performed_on", "entry_points", "result", "notes"}

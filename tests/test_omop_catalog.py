@@ -127,22 +127,34 @@ def test_renderer_matches_checked_in_lf_catalog_bytes():
     assert b"\r" not in rendered
 
 
-def test_renderer_check_mode_detects_changed_checked_in_catalog():
+def test_renderer_check_mode_detects_changed_checked_in_catalog(tmp_path):
     """The reproducibility gate must fail without rewriting a stale catalog."""
     original = CATALOG.read_bytes()
-    try:
-        CATALOG.write_bytes(b"stale catalog\n")
-        result = subprocess.run(
-            [sys.executable, str(RENDERER), "--check"],
-            cwd=ROOT,
+    # The CLI resolves inputs relative to its script. Keep the entire fixture
+    # private so concurrent readers never observe the deliberately invalid JSON.
+    for source in (RENDERER, SOURCE, CATALOG):
+        target = tmp_path / source.relative_to(ROOT)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(source.read_bytes())
+    renderer = tmp_path / RENDERER.relative_to(ROOT)
+    catalog = tmp_path / CATALOG.relative_to(ROOT)
+
+    def check():
+        return subprocess.run(
+            [sys.executable, str(renderer), "--check"],
+            cwd=tmp_path,
             check=False,
             capture_output=True,
             text=True,
         )
-        assert result.returncode == 1
-        assert CATALOG.read_bytes() == b"stale catalog\n"
-    finally:
-        CATALOG.write_bytes(original)
+
+    assert check().returncode == 0
+    catalog.write_bytes(b"stale catalog\n")
+    result = check()
+    assert result.returncode == 1
+    assert result.stderr == ""
+    assert CATALOG.read_bytes() == original, "check-mode test must leave the shared CLI catalog intact"
+    assert catalog.read_bytes() == b"stale catalog\n"
 
 
 @pytest.mark.parametrize(

@@ -1,0 +1,10 @@
+{
+  "contract_id": "execution-v1",
+  "levels": [
+    ["conceptual", ["logical"]],
+    ["dictionary-specified", ["dictionary"]],
+    ["parameterized", ["parameters", "mappings"]],
+    ["executable", ["environment", "adapter", "metadata", "fixtures"]],
+    ["validated", ["review"]]
+  ]
+}

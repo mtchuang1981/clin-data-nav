@@ -6,6 +6,11 @@ not list a source unless it was actually consulted.
 
 ## Common Header for Formal Deliverables
 
+Use one depth line and one of each header field before the required H2 sections.
+Give each required section substantive content. State the single maturity value
+on its own line and put any required restriction in Execution gate. Do not count
+examples, comments or fenced code as completed sections.
+
 Keep this header compact and complete for evidence navigation, research design,
 and implementation specification:
 
@@ -129,6 +134,11 @@ SPECIFICATION ONLY — NOT EXECUTABLE
 Without the required Adapter, current metadata, parameters, and fixtures,
 retain the specification-only marker and do not emit SQL-, SAS-, R-, or
 Python-shaped placeholders that could be mistaken for physical objects.
+
+In Data contract, distinguish 資料血緣 (versioned inputs, transformations and
+outputs) from program provenance. Mark missing lineage explicitly. In Validation
+gaps list unknown route, scope, authorization and compiler version individually.
+An Adapter version or matching digests cannot establish these facts.
 
 If a governed compiler pipeline is relevant, report its declaration/scope and
 compatibility status in the Data contract, the supported maturity in Code
