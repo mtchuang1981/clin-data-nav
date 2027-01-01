@@ -32,6 +32,7 @@ No extra, duplicate or missing IDs are allowed.
 search dates cannot follow checked_on. Future policy due dates remain allowed.
 The old ledger evaluator still decides due review. Do not guess unknown dates.
 
+The standalone ledger CLI shares the strict JSON reader, byte limit and depth limit.
 Apply these input limits:
 
 - Each input: at most 262,144 bytes.

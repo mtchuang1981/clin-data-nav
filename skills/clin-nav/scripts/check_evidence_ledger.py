@@ -12,6 +12,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
+from bounded_json import EVIDENCE_MAX_BYTES, read_strict_json
 from evidence_ledger import summarize_evidence_ledger, validate_evidence_ledger
 
 
@@ -50,7 +51,7 @@ def main() -> None:
     args = parser.parse_args()
     try:
         path = _external_path(args.input)
-        payload = json.loads(path.read_text(encoding="utf-8"))
+        payload = read_strict_json(path, max_bytes=EVIDENCE_MAX_BYTES)
         errors = validate_evidence_ledger(payload, as_of=args.as_of)
         if errors:
             raise ValueError("invalid evidence ledger")

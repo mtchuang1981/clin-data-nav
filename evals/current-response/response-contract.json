@@ -1,0 +1,10 @@
+{
+  "contract_id": "current-response-v1",
+  "header": ["Decision", "Confirmed facts", "Assumptions", "Limitations", "Sources actually consulted"],
+  "depths": {
+    "quick explanation": [],
+    "evidence navigation": ["Search scope", "Authority-ordered route", "Evidence table", "Conflicts and unreviewed gaps"],
+    "research design": ["Primary intent and design route", "Design fields and time anchors", "Data suitability and claim boundary", "Bias and validation gaps", "Analysis or diagnostics"],
+    "implementation specification": ["Governing evidence", "Data contract", "Code maturity", "Validation gaps", "Execution gate"]
+  }
+}

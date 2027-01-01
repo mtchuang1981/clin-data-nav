@@ -16,6 +16,10 @@ sensitive research context. The checked-in JSON is synthetic structure only.
 
 ## Fail-closed rules
 
+Both evidence CLIs accept UTF-8 JSON up to 262144 bytes per input and 12
+container levels. Reject duplicate keys, nonfinite numbers and oversized
+inputs without truncating or echoing them.
+
 - Use schema version `1` and the exact keys shown below. Use JSON `null` for an
   unknown date, version, or stable identifier.
   Never guess or invent a surrogate identifier.
@@ -25,6 +29,8 @@ sensitive research context. The checked-in JSON is synthetic structure only.
   but the source could not be inspected.
 - A `reviewed` source requires `reviewed_on`. The other review states require
   `reviewed_on: null`.
+- For assessed support, every linked source must be reviewed. Keep unreviewed
+  candidates separate from the claim's supporting sources.
 - `direct-support` and `partial-support` require at least one reviewed source
   and a specific `evidence_location`. Use `not-assessed` until those conditions
   are met. Use `unsupported` only when the reviewed material does not support

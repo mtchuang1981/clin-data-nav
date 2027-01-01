@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0 - 2026-12-30
+
+- RC4 requires the actual pipeline question, blocks unknown routing and missing compiler versions, and recognizes more Chinese contract wording.
+
+- Check maturity and compiler evidence offline. Separate current-response-v1 from frozen scores.
+- Reject ambiguous ledger JSON and inputs over 262144 bytes or 12 container levels.
+
 ## 0.14.1 - 2026-12-25
 
 - Clarified how to verify the active session, check measurement coverage by site, select the qualifying encounter and handle unknown results.

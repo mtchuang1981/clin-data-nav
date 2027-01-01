@@ -8,9 +8,11 @@ This reference does not authorize institutional access or implement an Adapter.
 ## Coordinator brief
 
 For orientation without a requested formal contract, use quick explanation.
-Lead with the handling decision. Give the four content parts below in order,
-in the user's language, using short prose or a small decision list rather than
-the formal implementation headings:
+Use four short sentences or bullets in the user's language. Start with the
+handling decision. The four items below specify content only. Omit Markdown
+headings, section titles and the formal header unless explicitly requested.
+諮詢初審請用四句短文或四個條列，直接說明處理決定、發現、待確認事項
+及下一步。除非使用者要求，不要使用 Markdown 標題、章節名稱或正式表頭。
 
 1. **Handling decision:** what can move forward now, the immediate deliverable,
    and what the current evidence cannot establish.
