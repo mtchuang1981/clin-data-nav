@@ -9,14 +9,14 @@ It does not supply private schemas or claim validated clinical conclusions.
 
 ## Install in a project
 
-Verified public release: [v0.14.1](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.14.1).
-See the [release notes](docs/releases/0.14.1.md) and
-[download verification record](docs/verification/2026-12-25-v0.14.1-publication.md).
+Verified public release: [v0.15.0](https://github.com/mtchuang1981/clin-data-nav/releases/tag/v0.15.0).
+See the [release notes](docs/releases/0.15.0.md) and
+[download verification record](docs/verification/2027-01-01-v0.15.0-publication.md).
 
 | Release asset | SHA-256 |
 | --- | --- |
-| [`clin-nav-0.14.1.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.14.1/clin-nav-0.14.1.zip) | `47930a1b8f1399949f0922d24753369c888798d0699c5233869128861a8cad5b` |
-| [`clin-nav-0.14.1.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.14.1/clin-nav-0.14.1.manifest.json) | `d93f086c3031ffcf044dac924a09297224e25d32ed7ecef7808dfa23969452a2` |
+| [`clin-nav-0.15.0.zip`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.15.0/clin-nav-0.15.0.zip) | `26ff9f5e813328a95949bfe8a9676d60cb956e6b908c713cfdf76007d31281c7` |
+| [`clin-nav-0.15.0.manifest.json`](https://github.com/mtchuang1981/clin-data-nav/releases/download/v0.15.0/clin-nav-0.15.0.manifest.json) | `8048db61927b112e2918ce8a409887edd5b093d14fa6800d1b872c8331572012` |
 
 ```bash
 npx skills add mtchuang1981/clin-data-nav
@@ -86,7 +86,7 @@ publish a Plugin.
 | Report a security concern | [Security](SECURITY.md) |
 | Share a safe installation or task-completion self-report | [Community usability feedback](https://github.com/mtchuang1981/clin-data-nav/issues/new?template=usability-feedback.yml) |
 | Prepare an approved release | [Release process](docs/release.md) |
-| Review v0.15.0 candidate changes | [Candidate notes](docs/releases/0.15.0.md), [current checks](evals/current-response/README.md) and [changelog](CHANGELOG.md) |
+| Review v0.15.0 changes | [Release notes](docs/releases/0.15.0.md), [current checks](evals/current-response/README.md) and [changelog](CHANGELOG.md) |
 | Check current product guidance | [OpenAI Skills in ChatGPT](https://help.openai.com/en/articles/20001066) and [Codex Skill documentation](https://learn.chatgpt.com/docs/build-skills) |
 
 ## Evidence, public boundary, and limitations
@@ -142,7 +142,7 @@ Without an approved Adapter, current metadata, parameters, and fixtures, an
 implementation request remains `SPECIFICATION ONLY — NOT EXECUTABLE` and must
 not invent local tables, columns, joins, codes, or production-ready logic.
 Incomplete requests receive question clarification and a missing-information
-list rather than fabricated certainty. Using the guidance alone does not require Python. The optional v0.14.1
+list rather than fabricated certainty. Using the guidance alone does not require Python. The optional v0.15.0
 offline helper `scripts/vocabulary_search.py` uses Python 3.11.
 See the [synthetic walkthrough](evals/feasibility-consultation/vocabulary-review.md)
 and [contributor setup](CONTRIBUTING.md).
